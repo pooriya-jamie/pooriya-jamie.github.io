@@ -48,11 +48,7 @@
         <div class="oa-site oa-paper" id="oa-a">
           <header class="oa-head">
             <div class="oa-logo"><span class="oa-brand"></span>OASIS Lab <small>UCLA</small></div>
-            <nav class="top-tabs" aria-label="Study">
-              <button data-view="0" aria-pressed="true">Overview</button>
-              <button data-view="1" aria-pressed="false">Explore data</button>
-              <button class="oa-about" data-info>About</button>
-            </nav>
+            <button class="oa-about" data-info>About the study</button>
           </header>
           <div id="oa-home">
             <div class="oa-hero">
@@ -96,35 +92,67 @@
                     <div class="oa-key oa-weekkey">
                       <span><i data-series="0" class="oa-dot"></i>TikTok</span><span><i data-series="1" class="oa-dot"></i>YouTube Shorts</span>
                     </div>
-                    <div class="oa-foot"><button data-go="5">Compare all seven days</button></div>
+                    <div class="oa-foot"><button data-go="5">Compare all seven days</button><button data-replay>Replay the week</button></div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div class="oa-explore" id="oa-b" hidden>
-            <div class="oa-work">
-              <div class="oa-rail">
-                <div class="oa-kicker">Compare</div>
-                <nav id="oa-modes" aria-label="Analysis"></nav>
-                <div class="oa-railnote">TikTok and YouTube Shorts<br />September–October 2026</div>
-              </div>
-              <div class="oa-plot">
-                <div class="oa-filters">
-                  <div data-domain class="oa-pick"></div>
-                  <div id="oa-surface" class="oa-pick"><button data-s="0">Search</button><button data-s="1">Feed</button></div>
+          <section class="oa-data" id="oa-b" aria-labelledby="oa-data-title">
+            <header>
+              <h2 id="oa-data-title">Explore the data</h2>
+              <small>September–October 2026</small>
+            </header>
+            <div class="oa-explore">
+              <div class="oa-work">
+                <div class="oa-rail">
+                  <div class="oa-kicker">Compare</div>
+                  <nav id="oa-modes" aria-label="Analysis"></nav>
                 </div>
-                <div class="oa-btitle">
-                  <h2 id="oa-measure"></h2>
-                  <select aria-label="Measure" id="oa-metric"></select>
+                <div class="oa-plot">
+                  <div class="oa-filters">
+                    <div data-domain class="oa-pick"></div>
+                    <div id="oa-surface" class="oa-pick"><button data-s="0">Search</button><button data-s="1">Feed</button></div>
+                  </div>
+                  <div class="oa-btitle">
+                    <h3 id="oa-measure"></h3>
+                    <select aria-label="Measure" id="oa-metric"></select>
+                  </div>
+                  <div class="oa-bsubtitle" id="oa-base"></div>
+                  <div id="oa-result" aria-live="polite"></div>
+                  <div id="oa-page"></div>
+                  <div id="oa-legend"></div>
                 </div>
-                <div class="oa-bsubtitle" id="oa-base"></div>
-                <div id="oa-result" aria-live="polite"></div>
-                <div id="oa-page"></div>
-                <div id="oa-legend"></div>
               </div>
             </div>
-          </div>
+          </section>
+          <section class="oa-film" id="oa-c" aria-labelledby="oa-week-title">
+            <div class="oa-scene">
+              <div class="oa-story">
+                <div class="oa-kicker">Seven-day replay</div>
+                <h2 id="oa-week-title">What stayed <br />in the <em>feed?</em></h2>
+                <div class="oa-pick" data-domain></div>
+                <select id="oa-track" aria-label="Feed measure"></select>
+                <div id="oa-caption"></div>
+              </div>
+              <div class="oa-handsets">
+                <div class="oa-device" id="oa-phone0"></div>
+                <div class="oa-device" id="oa-phone1"></div>
+                <div class="oa-keys">Share of eligible feed posts · Each square is one percentage point</div>
+              </div>
+            </div>
+            <div class="oa-trackwrap">
+              <div class="oa-transport">
+                <button id="oa-play" aria-label="Play the seven days"></button>
+                <div><b id="oa-when"></b><small id="oa-status"></small></div>
+              </div>
+              <div class="oa-scrub">
+                <div id="oa-lines" role="img" aria-label="Daily shares by platform"></div>
+                <div id="oa-days" role="group" aria-label="Choose a feed day"></div>
+              </div>
+            </div>
+          </section>
+          <footer class="oa-footer"><span>OASIS Lab · UCLA</span><button data-top>Back to top</button></footer>
         </div>
       </div>
       <style>
@@ -898,25 +926,7 @@
         #oa-research .oa-head {
           height: 56px;
         }
-        #oa-research .top-tabs {
-          display: flex;
-          align-items: center;
-          gap: clamp(15px, 3cqw, 36px);
-          height: 100%;
-        }
-        #oa-research .top-tabs button {
-          font-size: 14px;
-          font-weight: 550;
-          height: 100%;
-          border-bottom: 2px solid transparent;
-          color: var(--sub);
-          white-space: nowrap;
-        }
-        #oa-research .top-tabs button[aria-pressed="true"] {
-          border-color: var(--tttext);
-          color: var(--tttext);
-          font-weight: 650;
-        }
+
         #oa-research .oa-hero {
           min-height: 0;
           grid-template-columns: 56% 44%;
@@ -1161,9 +1171,7 @@
           #oa-research .oa-explore {
             min-height: 0;
           }
-          #oa-research .top-tabs button {
-            font-size: 13px;
-          }
+
           #oa-research .oa-stats {
             gap: 9px;
           }
@@ -1216,9 +1224,7 @@
             height: 49px;
             gap: 4px;
           }
-          #oa-research .top-tabs button {
-            font-size: 12px;
-          }
+
           #oa-research .oa-a-nav {
             margin: 13px 0;
           }
@@ -1282,9 +1288,6 @@
           }
         }
         @container oa (max-width:360px) {
-          #oa-research .top-tabs {
-            gap: 10px;
-          }
           #oa-research .oa-site .oa-logo {
             font-size: 13px;
           }
@@ -1314,7 +1317,7 @@
         #oa-research .oa-head {
           height: 4rem;
         }
-        #oa-research .top-tabs button,
+
         #oa-research .oa-pick button,
         #oa-research .oa-foot button,
         #oa-research .oa-compare h3,
@@ -1483,9 +1486,6 @@
             grid-template-columns: 1fr 1fr 1.05fr;
           }
           #oa-research .oa-top,
-          #oa-research .top-tabs button {
-            font-size: 0.8125rem;
-          }
           #oa-research .oa-pick button {
             padding: 7px 10px;
             font-size: 0.875rem;
@@ -1530,9 +1530,6 @@
           }
         }
         @container oa (max-width:375px) {
-          #oa-research .top-tabs button {
-            font-size: 0.75rem;
-          }
           #oa-research .oa-pick button {
             font-size: 0.8125rem;
             padding-inline: 9px;
@@ -1547,6 +1544,503 @@
             font-size: 11.5px;
           }
         }
+        #oa-research .oa-film {
+          color: var(--ink);
+          --paper: light-dark(#102632, #081c25);
+          --ink: light-dark(#fcf8ed, #fffcf5);
+          --sub: light-dark(#c1d4db, #b6cdd6);
+          --line: light-dark(#37515c, #2b4550);
+          --wash: light-dark(#213b48, #1b3540);
+          --tt: light-dark(#50d6c8, #53dacb);
+          --yt: light-dark(#ffca56, #ffcc60);
+          --tttext: var(--tt);
+          --yttext: var(--yt);
+          background: radial-gradient(ellipse at 80% 46%, #29455055, transparent 62%), var(--paper);
+          display: flex;
+          flex-direction: column;
+          --side: clamp(18px, 4.6cqw, 48px);
+        }
+        #oa-research .oa-scene {
+          flex: 1;
+          display: grid;
+          grid-template-columns: 43% 57%;
+          align-items: center;
+          padding: 13px var(--side) 23px;
+          position: relative;
+        }
+        #oa-research .oa-story {
+          padding: 8px 0;
+        }
+        #oa-research .oa-story h2 {
+          font: 400 clamp(38px, 6.15cqw, 69px) / 1.01 var(--serif);
+          margin-top: 15px;
+          letter-spacing: -0.05em;
+          margin-bottom: 24px;
+        }
+        #oa-research .oa-story .oa-kicker {
+          font-size: 11px;
+        }
+        #oa-research .oa-story select {
+          display: block;
+          margin-top: 12px;
+          color-scheme: dark;
+          background-color: var(--wash);
+          padding: 9px 14px;
+          min-width: 205px;
+          border-radius: 21px;
+          font-size: 14px;
+        }
+        #oa-research #oa-caption {
+          font-size: 15px;
+          line-height: 1.45;
+          color: var(--sub);
+          margin-top: 17px;
+          max-width: 23em;
+          min-height: 45px;
+        }
+        #oa-research .oa-handsets {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 16px 2.2cqw;
+          justify-items: center;
+          justify-self: center;
+          width: min(100%, 454px);
+        }
+        #oa-research .oa-device {
+          background: linear-gradient(165deg, color-mix(in srgb, var(--series) 12%, var(--paper)), var(--paper) 62%);
+          border-radius: 30px;
+          width: 100%;
+          max-width: 200px;
+          padding: 13px clamp(10px, 1.9cqw, 21px) 12px;
+          text-align: center;
+          border: 1px solid color-mix(in srgb, var(--series) 48%, var(--line));
+          box-shadow:
+            0 11px 36px #06141c70,
+            inset 0 0 0 4px #03131c;
+        }
+        #oa-research .oa-device:before,
+        #oa-research .oa-device:after {
+          content: "";
+          display: block;
+          margin: 0 auto 12px;
+          width: 29%;
+          height: 8px;
+          background: #03131c;
+          border-radius: 12px;
+        }
+        #oa-research .oa-device:after {
+          margin: 14px auto 0;
+          width: 44%;
+          height: 3px;
+          background: var(--sub);
+        }
+        #oa-research .oa-device h3 {
+          font-size: 14px;
+          font-weight: 500;
+          white-space: nowrap;
+        }
+        #oa-research .oa-device b {
+          display: block;
+          color: var(--series);
+          font-size: clamp(28px, 4.25cqw, 46px);
+          letter-spacing: -0.05em;
+          font-weight: 550;
+          line-height: 1.22;
+          font-variant-numeric: tabular-nums;
+        }
+        #oa-research .oa-device small {
+          font-size: 11px;
+          color: var(--sub);
+          font-variant-numeric: tabular-nums;
+        }
+        #oa-research .oa-matrix {
+          display: grid;
+          grid-template-columns: repeat(10, 1fr);
+          gap: 4px;
+          aspect-ratio: 1;
+          margin: 14px 0 7px;
+        }
+        #oa-research .oa-matrix i {
+          border-radius: 2px;
+          background: var(--line);
+          position: relative;
+          overflow: hidden;
+        }
+        #oa-research .oa-matrix i:after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: var(--series);
+          transform: scaleX(var(--level));
+          transform-origin: left;
+        }
+        #oa-research .oa-film[data-ready] .oa-matrix i:after {
+          transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.3, 1);
+        }
+        #oa-research .oa-keys {
+          grid-column: 1/-1;
+          font-size: 12px;
+          line-height: 1.5;
+          color: var(--sub);
+          text-align: center;
+        }
+        #oa-research .oa-trackwrap {
+          display: grid;
+          grid-template-columns: 185px 1fr;
+          align-items: center;
+          gap: 22px;
+          padding: 16px var(--side) 19px;
+          border-top: 1px solid var(--line);
+          background: rgb(0 0 0 / 0.1);
+        }
+        #oa-research .oa-transport {
+          display: flex;
+          align-items: center;
+          gap: 14px;
+        }
+        #oa-research .oa-transport b,
+        #oa-research .oa-transport small {
+          display: block;
+        }
+        #oa-research .oa-transport b {
+          font-size: 23px;
+          letter-spacing: -0.04em;
+          font-weight: 550;
+        }
+        #oa-research .oa-transport small {
+          font-size: 12px;
+          color: var(--sub);
+          white-space: nowrap;
+        }
+        #oa-research #oa-play {
+          width: 50px;
+          height: 50px;
+          flex: none;
+          border-radius: 100%;
+          background: var(--ink);
+          color: var(--paper);
+        }
+        #oa-research #oa-play svg {
+          width: 22px;
+          height: 22px;
+          fill: currentColor;
+        }
+        #oa-research #oa-lines {
+          width: 100%;
+          height: 81px;
+        }
+        #oa-research #oa-lines svg {
+          display: block;
+          overflow: visible;
+        }
+        #oa-research #oa-days {
+          display: grid;
+          grid-template-columns: repeat(7, 1fr);
+        }
+        #oa-research #oa-days button {
+          font-size: 13px;
+          position: relative;
+          isolation: isolate;
+          min-height: 32px;
+          color: var(--sub);
+        }
+        #oa-research #oa-days button[aria-pressed="true"] {
+          font-weight: 650;
+          color: var(--paper);
+        }
+        #oa-research #oa-days button[aria-pressed="true"]:after {
+          content: "";
+          position: absolute;
+          width: 29px;
+          height: 29px;
+          background: var(--ink);
+          border-radius: 50%;
+          z-index: -1;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          #oa-research .oa-film[data-ready] .oa-matrix i:after {
+            transition: none;
+          }
+        }
+        @container oa (max-width:840px) {
+          #oa-research .oa-scene {
+            grid-template-columns: 41% 55%;
+            gap: 4%;
+          }
+          #oa-research .oa-story .oa-kicker {
+            font-size: 10px;
+          }
+          #oa-research .oa-device {
+            border-radius: 25px;
+          }
+          #oa-research .oa-matrix {
+            gap: 3px;
+          }
+          #oa-research .oa-trackwrap {
+            grid-template-columns: 181px 1fr;
+            gap: 15px;
+          }
+        }
+        @container oa (max-width:700px) {
+          #oa-research .oa-trackwrap {
+            grid-template-columns: 1fr;
+            gap: 9px;
+            padding-block: 10px;
+          }
+          #oa-research .oa-transport b,
+          #oa-research .oa-transport small {
+            display: inline-block;
+          }
+          #oa-research .oa-transport small {
+            margin-left: 12px;
+          }
+          #oa-research #oa-play {
+            width: 40px;
+            height: 40px;
+          }
+          #oa-research .oa-device h3 {
+            font-size: 12px;
+          }
+          #oa-research .oa-device small {
+            font-size: 10px;
+          }
+          #oa-research .oa-story select {
+            min-width: 0;
+            width: 100%;
+            font-size: 13px;
+          }
+          #oa-research .oa-matrix {
+            gap: 2px;
+          }
+        }
+        @container oa (max-width:550px) {
+          #oa-research .oa-scene {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 12px;
+            padding: 6px var(--side) 14px;
+            justify-content: center;
+          }
+          #oa-research .oa-story {
+            text-align: center;
+            padding: 0;
+          }
+          #oa-research .oa-story h2 br {
+            display: none;
+          }
+          #oa-research .oa-story h2 {
+            font-size: clamp(27px, 7.1cqw, 37px);
+            margin-bottom: 16px;
+          }
+          #oa-research .oa-story .oa-pick {
+            margin: auto;
+            display: flex;
+          }
+          #oa-research .oa-story select {
+            margin: 7px auto;
+            width: auto;
+            padding: 7px 12px;
+          }
+          #oa-research #oa-caption {
+            margin: 9px auto 0;
+            font-size: 13px;
+            min-height: 36px;
+          }
+          #oa-research .oa-handsets {
+            width: min(100%, 350px);
+            align-self: center;
+            gap: 9px 13px;
+          }
+          #oa-research .oa-device {
+            padding: 12px 13px 10px;
+          }
+          #oa-research .oa-keys {
+            font-size: 11px;
+          }
+          #oa-research .oa-device:before {
+            margin-bottom: 8px;
+          }
+          #oa-research .oa-device:after {
+            margin-top: 10px;
+          }
+          #oa-research .oa-matrix {
+            margin: 9px 0 5px;
+          }
+        }
+        #oa-research .oa-film .oa-story h2 em {
+          color: var(--tt);
+        }
+        #oa-research .oa-film .oa-story .oa-kicker {
+          font-size: 0.75rem;
+          color: var(--tt);
+        }
+        #oa-research .oa-film .oa-scene {
+          padding-top: clamp(24px, 4.6cqw, 56px);
+          padding-bottom: clamp(20px, 3cqw, 40px);
+        }
+        #oa-research .oa-film #oa-track {
+          color: var(--ink);
+          padding-right: 36px;
+          background-color: var(--wash);
+          min-height: 42px;
+        }
+        #oa-research .oa-film .oa-device small {
+          font-size: 0.75rem;
+          white-space: nowrap;
+        }
+        #oa-research .oa-film #oa-days button {
+          min-height: 44px;
+          font-size: 0.875rem;
+        }
+        #oa-research .oa-film #oa-days button[aria-pressed="true"]:after {
+          width: 34px;
+          height: 34px;
+        }
+        #oa-research .oa-film #oa-days button:hover {
+          color: var(--tttext);
+        }
+        #oa-research .oa-film #oa-days button[aria-pressed="true"]:hover {
+          color: var(--paper);
+        }
+        #oa-research .oa-film .oa-keys {
+          font-size: 0.813rem;
+        }
+        #oa-research .oa-film .oa-scrub {
+          min-width: 0;
+        }
+        #oa-research .oa-film .oa-device h3 {
+          display: flex;
+          gap: 6px;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.875rem;
+        }
+        #oa-research .oa-device h3:before {
+          content: "";
+          background: var(--series);
+          width: 9px;
+          height: 9px;
+          border-radius: 50%;
+        }
+        #oa-research #oa-phone1 h3:before {
+          border-radius: 2px;
+        }
+        #oa-research .oa-site .oa-about {
+          font-size: 0.9rem;
+          font-weight: 600;
+          color: var(--tttext);
+          min-height: 44px;
+        }
+        #oa-research .oa-data {
+          border-top: 1px solid var(--line);
+          margin: 12px var(--side) clamp(30px, 4cqw, 50px);
+          scroll-margin-top: 8px;
+        }
+        #oa-research .oa-data > header {
+          display: flex;
+          justify-content: space-between;
+          align-items: baseline;
+          gap: 8px;
+          flex-wrap: wrap;
+          padding: clamp(20px, 2.5cqw, 30px) 0;
+        }
+        #oa-research .oa-data > header h2 {
+          font: 400 clamp(30px, 4cqw, 48px) / 1.06 var(--serif);
+          letter-spacing: -0.045em;
+        }
+        #oa-research .oa-data > header small {
+          font-size: 0.875rem;
+          color: var(--sub);
+        }
+        #oa-research .oa-data .oa-explore {
+          border: 1px solid var(--line);
+          min-height: 0;
+          border-radius: 14px;
+          overflow: clip;
+        }
+        #oa-research .oa-data .oa-work {
+          min-height: 0;
+        }
+        #oa-research .oa-data .oa-plot {
+          padding: clamp(16px, 2.4cqw, 32px);
+        }
+        #oa-research .oa-data .oa-btitle h3 {
+          font: 400 clamp(26px, 3cqw, 36px) / 1.1 var(--serif);
+          letter-spacing: -0.04em;
+        }
+        #oa-research .oa-a-nav,
+        #oa-research .oa-film {
+          scroll-margin-top: 12px;
+        }
+        #oa-research .oa-footer {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 16px var(--side);
+          gap: 8px;
+          font-size: 0.875rem;
+          color: var(--sub);
+        }
+        #oa-research .oa-footer button {
+          font-size: 0.875rem;
+          min-height: 42px;
+          color: var(--tttext);
+          font-weight: 600;
+        }
+        @container oa (max-width:930px) {
+          #oa-research .oa-data .oa-record:not(.oa-two) {
+            grid-template-columns: 1.25fr 1fr 80px 80px 94px;
+            column-gap: 6px;
+          }
+          #oa-research .oa-data .oa-plot {
+            padding: 16px 12px;
+          }
+        }
+        @container oa (max-width:760px) {
+          #oa-research .oa-data {
+            margin-inline: 0;
+          }
+          #oa-research .oa-data > header {
+            margin-inline: var(--side);
+          }
+          #oa-research .oa-data .oa-explore {
+            border-radius: 0;
+            border-inline: 0;
+          }
+          #oa-research .oa-film .oa-device small {
+            font-size: 0.7rem;
+          }
+          #oa-research .oa-film .oa-device h3 {
+            font-size: 0.78rem;
+          }
+        }
+        @container oa (max-width:550px) {
+          #oa-research .oa-data .oa-record:not(.oa-two) {
+            grid-template-columns: 1fr 1fr 1.05fr;
+          }
+          #oa-research .oa-film {
+            --side: 12px;
+          }
+          #oa-research .oa-film #oa-track {
+            font-size: 1rem;
+          }
+          #oa-research .oa-film .oa-device {
+            padding-inline: 10px;
+          }
+          #oa-research .oa-film .oa-story h2 {
+            margin: 9px 0 12px;
+          }
+          #oa-research .oa-data .oa-btitle h3 {
+            font-size: 1.5rem;
+          }
+          #oa-research .oa-footer {
+            font-size: 0.75rem;
+          }
+          #oa-research .oa-footer button {
+            font-size: 0.8rem;
+          }
+        }
       </style>
       <script>
         (() => {
@@ -1554,7 +2048,8 @@
           const $ = (sel) => root.querySelector(sel),
             all = (sel) => Array.from(root.querySelectorAll(sel));
           const A = $("#oa-home"),
-            B = $("#oa-b");
+            B = $("#oa-b"),
+            C = $("#oa-c");
           const main = {
             0: {
               "Related to the search": [
@@ -2282,39 +2777,43 @@
           const fmt = (n, d = 1) => (n == null ? "—" : n.toFixed(d).replace("-", "−"));
           const pct = (n, d = 1) => fmt(n, d) + "%";
           const name = (d) => (d ? "Politics" : "Mental health");
-          const state = { domain: 0, view: 0, mode: 0, s: 0, metric: 0, page: 0 };
-          // Use the address bar for shareable views. No account data or browser storage.
+          const state = { domain: 0, mode: 2, s: 0, metric: 0, page: 0, day: 0, track: 0 };
           const sections = ["relevance", "queries", "categories", "stance", "harm", "by-day"];
           function restoreView() {
             const [domain, section, surface, metric, page] = location.hash.slice(1).split("/");
             const mode = sections.indexOf(section);
+            const replay = section === "replay";
+            const measure = /^[0-2]$/.test(metric) ? Number(metric) : 0;
             Object.assign(state, {
               domain: Number(domain === "politics"),
-              view: Number(mode !== -1),
-              mode: Math.max(0, mode),
-              s: Number(surface === "feed"),
-              metric: /^[0-2]$/.test(metric) ? Number(metric) : 0,
-              page: /^[1-4]$/.test(page) ? Number(page) - 1 : 0,
+              mode: mode < 0 ? 2 : mode,
+              s: Number(surface === "feed" && mode >= 2 && mode < 5),
+              metric: mode < 0 ? 0 : measure,
+              page: mode >= 0 && /^[1-4]$/.test(page) ? +page - 1 : 0,
+              track: replay || mode === 5 ? measure : 0,
+              day: replay && /^[1-7]$/.test(surface) ? +surface - 1 : 0,
             });
+            return replay ? C : mode >= 0 ? B : A;
           }
-          restoreView();
-          function save() {
+          function save(section, replace = false) {
             const base = state.domain ? "politics" : "mental-health";
-            const path = state.view
-              ? [
-                  base,
-                  sections[state.mode],
-                  state.mode === 5 || (state.mode >= 2 && state.s) ? "feed" : state.mode < 1 ? "both" : "search",
-                  state.metric,
-                  state.page + 1,
-                ].join("/")
-              : base;
-            if (location.hash.slice(1) === path) return;
-            try {
-              history.pushState(null, "", "#" + path);
-            } catch {
-              location.hash = path;
-            }
+            const path =
+              section === C
+                ? [base, "replay", state.day + 1, state.track].join("/")
+                : section === B
+                  ? [
+                      base,
+                      sections[state.mode],
+                      state.mode === 5 || (state.mode >= 2 && state.s) ? "feed" : state.mode === 0 ? "both" : "search",
+                      state.metric,
+                      state.page + 1,
+                    ].join("/")
+                  : base;
+            if (location.hash.slice(1) !== path) history[replace ? "replaceState" : "pushState"](null, "", "#" + path);
+          }
+          function jump(target, animate = true) {
+            const behavior = animate && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "instant";
+            target.scrollIntoView({ behavior, block: "start" });
           }
           const pressed = (sel, key, val) =>
             all(sel).forEach((e) => e.setAttribute("aria-pressed", Number(e.dataset[key]) === val ? "true" : "false"));
@@ -2683,51 +3182,231 @@
             };
             info.querySelector("button").focus();
           }
+          let timer = null;
+          for (let i = 0; i < 2; i++) {
+            const phone = $("#oa-phone" + i);
+            phone.dataset.series = i;
+            phone.innerHTML =
+              "<h3>" + platforms[i] + '</h3><b></b><div class="oa-matrix" aria-hidden="true">' + "<i></i>".repeat(100) + "</div><small></small>";
+          }
+          $("#oa-days").innerHTML = Array.from(
+            { length: 7 },
+            (_, i) => '<button data-day="' + i + '" aria-label="Day ' + (i + 1) + '">' + (i + 1) + "</button>"
+          ).join("");
+          function drawTimeline() {
+            const lines = $("#oa-lines"),
+              w = lines.clientWidth;
+            if (w < 5) return;
+            const { domain: d, day: j, track: k } = state,
+              pair = Object.values(daily[d])[k];
+            const top = Math.ceil(Math.max(...pair.flat().map((x) => x[0])) / 5) * 5;
+            const x = (i) => (w * (i + 0.5)) / 7,
+              y = (v) => 71 - (60 * v) / top;
+            let art =
+              '<path d="M0 11H' +
+              w +
+              "M0 71H" +
+              w +
+              '" stroke="var(--line)" stroke-width="1" fill="none"/><line x1="' +
+              x(j) +
+              '" x2="' +
+              x(j) +
+              '" y1="3" y2="80" stroke="var(--sub)" opacity=".8" stroke-dasharray="2 3"/>';
+            pair.forEach((values, i) => {
+              const color = i ? "var(--yt)" : "var(--tt)";
+              art +=
+                '<polyline points="' +
+                values.map(([v], n) => x(n) + "," + y(v)).join(" ") +
+                '" fill="none" stroke="' +
+                color +
+                '" stroke-width="2.2" stroke-linejoin="round" ' +
+                (i ? 'stroke-dasharray="6 3"' : "") +
+                "/>";
+              values.forEach(([v], n) => {
+                const xx = x(n),
+                  yy = y(v),
+                  r = n === j ? 5.6 : 3;
+                art +=
+                  '<g fill="' +
+                  color +
+                  '" stroke="var(--paper)" stroke-width="1.4">' +
+                  (i
+                    ? '<rect x="' + (xx - r * 0.8) + '" y="' + (yy - r * 0.8) + '" width="' + r * 1.6 + '" height="' + r * 1.6 + '" rx="1"/>'
+                    : '<circle cx="' + xx + '" cy="' + yy + '" r="' + r + '"/>') +
+                  "</g>";
+              });
+            });
+            lines.innerHTML = '<svg width="100%" height="81" aria-hidden="true">' + art + "</svg>";
+            lines.setAttribute("aria-label", pair.map((v, i) => platforms[i] + ", Days 1 to 7: " + v.map((a) => pct(a[0], 2)).join(", ")).join(". "));
+          }
+          function updatePlay() {
+            const pl = $("#oa-play");
+            pl.innerHTML =
+              '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (timer ? "M5 4h5v16H5zM14 4h5v16h-5z" : "M6 3v18l15-9z") + '"/></svg>';
+            pl.setAttribute("aria-label", timer ? "Pause" : state.day === 6 ? "Replay the week" : "Play feed changes");
+          }
+          function pause() {
+            if (timer) clearInterval(timer);
+            timer = null;
+            updatePlay();
+          }
+          function drawC() {
+            const { domain: d, day: j, track: k } = state;
+            pressed("#oa-c [data-dom]", "dom", d);
+            pressed("[data-day]", "day", j);
+            const measures = Object.keys(daily[d]),
+              pair = daily[d][measures[k]];
+            const track = $("#oa-track");
+            if (track.dataset.domkey !== String(d)) {
+              track.innerHTML = measures.map((label, i) => '<option value="' + i + '">' + label + "</option>").join("");
+              track.dataset.domkey = String(d);
+            }
+            track.value = String(k);
+            pair.forEach((values, i) => {
+              const [v, lo, hi] = values[j],
+                phone = $("#oa-phone" + i);
+              phone.querySelector("b").textContent = pct(v, 2);
+              phone.querySelector("small").textContent = "95% CI " + fmt(lo, 2) + "–" + fmt(hi, 2) + "%";
+              phone.querySelectorAll("i").forEach((dot, n) => dot.style.setProperty("--level", Math.max(0, Math.min(1, v - n))));
+            });
+            $("#oa-when").textContent = "Day " + (j + 1);
+            $("#oa-status").textContent = j === 0 ? "After searching" : "No new searches";
+            $("#oa-caption").textContent =
+              k === 0
+                ? d
+                  ? "On YouTube, related posts fell from 12.0% on Day 1 to 3.1% on Day 2."
+                  : "On YouTube, the share of related posts nearly halved over the week."
+                : measures[k].startsWith("Religion")
+                  ? "Religious posts not related to the search took up more of YouTube’s feed by Day 7."
+                  : d
+                    ? "On YouTube, fewer than 1% of feed posts took a party position after Day 1."
+                    : "YouTube showed a larger share of potentially supportive posts every day.";
+            updatePlay();
+            drawTimeline();
+          }
           function refresh() {
             pressed("[data-dom]", "dom", state.domain);
-            pressed("[data-view]", "view", state.view);
-            A.hidden = !!state.view;
-            B.hidden = !state.view;
-            if (state.view) drawB();
-            else drawA();
+            drawA();
+            drawB();
+            drawC();
+          }
+          function syncSelection() {
+            pause();
+            const target = restoreView();
+            refresh();
+            if (target !== A || location.hash) jump(target, false);
+            else window.scrollTo(0, 0);
           }
           root.addEventListener("click", (e) => {
             const btn = e.target.closest("button");
             if (!btn) return;
             const d = btn.dataset;
-            if (btn.hasAttribute("data-info")) return about(btn);
-            if (d.view != null) state.view = +d.view;
-            else if (d.dom != null) {
+            const area = btn.closest("#oa-c") || btn.closest("#oa-b") || A;
+            if (btn.hasAttribute("data-info")) {
+              pause();
+              return about(btn);
+            }
+            if (btn.hasAttribute("data-top")) {
+              pause();
+              jump(root);
+              $(".oa-about").focus({ preventScroll: true });
+              save(A);
+              return;
+            }
+            if (btn.id === "oa-play") {
+              if (timer) {
+                pause();
+                return;
+              }
+              if (state.day === 6) state.day = 0;
+              timer = setInterval(() => {
+                if (document.hidden) return pause();
+                state.day++;
+                if (state.day === 6) pause();
+                drawC();
+                save(C, true);
+              }, 1800);
+              drawC();
+              save(C);
+              return;
+            }
+            pause();
+            if (d.dom != null) {
+              const oldTop = btn.getBoundingClientRect().top;
               state.domain = +d.dom;
               state.page = 0;
+              refresh();
+              if (area !== A) window.scrollBy(0, btn.getBoundingClientRect().top - oldTop);
             } else if (d.go != null) {
-              Object.assign(state, { view: 1, mode: +d.go, page: 0, metric: 0, s: 0 });
-            } else if (d.mode != null) Object.assign(state, { mode: +d.mode, metric: 0, page: 0 });
-            else if (d.s != null) {
-              state.s = +d.s;
-              state.page = 0;
-            } else if (d.page != null) state.page += +d.page;
-            else return;
-            refresh();
-            if (d.go != null || d.view != null) window.scrollTo(0, 0);
-            if (d.go != null) $("#oa-modes [aria-pressed=true]").focus({ preventScroll: true });
-            if (d.page != null) $("#oa-page button:not(:disabled)")?.focus({ preventScroll: true });
-            save();
+              Object.assign(state, { mode: +d.go, page: 0, metric: 0, s: 0 });
+              if (state.mode === 5) state.track = 0;
+              drawB();
+              drawC();
+              save(B);
+              jump(B);
+              $("#oa-modes [aria-pressed=true]").focus({ preventScroll: true });
+              return;
+            } else if (d.day != null) {
+              state.day = +d.day;
+              drawC();
+            } else if (d.replay != null) {
+              state.track = state.mode === 5 ? state.metric : 0;
+              drawC();
+              save(C);
+              jump(C);
+              $("#oa-play").focus({ preventScroll: true });
+              return;
+            } else {
+              if (d.mode != null) Object.assign(state, { mode: +d.mode, metric: +d.mode === 5 ? state.track : 0, page: 0 });
+              else if (d.s != null) {
+                state.s = +d.s;
+                state.page = 0;
+              } else if (d.page != null) state.page += +d.page;
+              else return;
+              drawB();
+              if (d.page != null) $("#oa-page button:not(:disabled)")?.focus({ preventScroll: true });
+            }
+            save(area);
           });
           $("#oa-metric").onchange = (e) => {
+            pause();
             state.metric = +e.target.value;
             state.page = 0;
             drawB();
-            save();
+            if (state.mode === 5) {
+              state.track = state.metric;
+              drawC();
+            }
+            save(B);
+          };
+          $("#oa-track").onchange = (e) => {
+            pause();
+            state.track = +e.target.value;
+            drawC();
+            if (state.mode === 5) {
+              state.metric = state.track;
+              drawB();
+            }
+            save(C);
           };
           new ResizeObserver(trend).observe($("#oa-smalltrend"));
+          new ResizeObserver(drawTimeline).observe($("#oa-lines"));
+          new IntersectionObserver(([entry]) => {
+            if (!entry.isIntersecting && timer) pause();
+          }).observe(C);
+          document.addEventListener("visibilitychange", () => {
+            if (document.hidden) pause();
+          });
           window.addEventListener("hashchange", () => {
             $(".oa-panel button")?.click();
-            restoreView();
-            refresh();
-            window.scrollTo(0, 0);
+            syncSelection();
           });
-          refresh();
+          syncSelection();
+          requestAnimationFrame(() =>
+            requestAnimationFrame(() => {
+              C.dataset.ready = "";
+            })
+          );
         })();
       </script>
     </main>

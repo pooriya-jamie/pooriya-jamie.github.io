@@ -12,7 +12,10 @@
     />
     <meta name="robots" content="noindex,nofollow" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Compare TikTok and YouTube Shorts search results and feeds across four rounds of a UCLA OASIS Lab audit." />
+    <meta
+      name="description"
+      content="Compare TikTok and YouTube Shorts search results and feeds across four rounds of a UCLA OASIS Lab audit."
+    />
     <meta name="author" content="Pooriya Jamie, Homa Hosseinmardi, Lily Harkes, and Amir Ghasemian" />
     <title>What Else Could Users Have Seen? · UCLA OASIS Lab</title>
     <link
@@ -448,75 +451,11 @@
         background: var(--text);
         left: 50%;
       }
-      .compare + .compare {
-        margin-top: 23px;
-      }
-      .compare h3,
-      .group {
-        font-size: 0.96rem;
-        font-weight: 620;
-      }
-      .compare h3 span {
-        color: var(--text);
-        font-size: 0.84rem;
-        margin-left: 10px;
-        font-weight: 400;
-      }
-      .row {
-        gap: 18px;
-        margin: 6px 0;
-      }
-      .row .serieslabel {
-        width: 86px;
-        font-size: 0.92rem;
-      }
       .viz strong {
         color: var(--num);
         font-variant-numeric: tabular-nums;
         font-weight: 620;
         letter-spacing: -0.02em;
-      }
-      .row strong {
-        width: 65px;
-        text-align: right;
-        font-size: 1.16rem;
-      }
-      .pair {
-        display: grid;
-        align-items: center;
-        grid-template-columns: minmax(0, 31%) minmax(0, 1fr) 72px 81px;
-        gap: 10px;
-        font-size: 0.94rem;
-      }
-      .columns {
-        font-size: 0.86rem;
-        margin-bottom: 5px;
-      }
-      .pair .serieslabel,
-      .pair strong {
-        justify-self: end;
-      }
-      .rails {
-        display: grid;
-        gap: 3px;
-      }
-      .rails .rail {
-        height: 7px;
-        border-radius: 2px;
-      }
-      .item {
-        min-height: 49px;
-        padding-block: 10px;
-        line-height: 1.32;
-      }
-      .item + .item {
-        border-top: 1px solid var(--line);
-      }
-      .group {
-        margin: 18px 0 4px;
-      }
-      .columns + .group {
-        margin-top: -23px;
       }
       .expand {
         margin-top: 6px;
@@ -917,28 +856,6 @@
         .platforms span {
           gap: 6px;
         }
-        .pair {
-          grid-template-columns: 1fr 61px 67px;
-          gap: 6px;
-          font-size: 0.88rem;
-        }
-        .item {
-          padding: 11px 0;
-        }
-        .rails {
-          grid-column: 1/-1;
-          grid-row: 2;
-        }
-        .columns span:nth-child(2) {
-          display: none;
-        }
-        .columns {
-          font-size: 0.79rem;
-        }
-        .columns + .group {
-          margin-top: -24px;
-          font-size: 0.88rem;
-        }
         .serieslabel {
           gap: 5px;
         }
@@ -953,18 +870,6 @@
         .chapter {
           padding: 24px 0 32px;
         }
-        .row {
-          gap: 10px;
-        }
-        .row strong {
-          font-size: 1rem;
-          width: 54px;
-        }
-        .row .serieslabel {
-          width: 74px;
-          font-size: 0.875rem;
-        }
-
         .plot {
           height: 175px;
         }
@@ -1063,6 +968,692 @@
             border-color 0.15s;
         }
       }
+
+      .mast {
+        min-height: 64px;
+      }
+      #illustration {
+        margin: -4% -3% -4% -4%;
+      }
+      .hero {
+        padding-block: clamp(25px, 3vw, 42px);
+      }
+      .highlights {
+        padding: 20px 0 30px;
+        border-top: 1px solid var(--line);
+      }
+      .highlights h2 {
+        font:
+          650 0.8rem/1.3 "Segoe UI",
+          Arial,
+          sans-serif;
+        color: var(--tealtext);
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+      }
+      #headlines {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 16px;
+      }
+      #headlines a {
+        color: var(--text);
+        text-decoration: none;
+        line-height: 1.5;
+        font-size: 1rem;
+        padding-inline: 8%;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      #headlines a:first-child {
+        padding-left: 0;
+      }
+      #headlines a:last-child {
+        padding-right: 0;
+      }
+      #headlines a + a {
+        border-left: 1px solid var(--line);
+      }
+      .headline-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: var(--ink);
+        letter-spacing: -0.025em;
+        font-weight: 650;
+        font-size: 1.17rem;
+        line-height: 1.15;
+        gap: 8px;
+        min-height: 34px;
+      }
+      .headline-top small {
+        color: var(--tealtext);
+        font-size: 0.83rem;
+        letter-spacing: 0.02em;
+        margin-right: 8px;
+      }
+      .headline-top svg {
+        flex: none;
+        width: clamp(50px, 5vw, 75px);
+      }
+      #headlines a:hover .headline-top {
+        color: var(--tealtext);
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      }
+      #headlines b,
+      .finding b {
+        font-weight: 650;
+        color: var(--ink);
+      }
+      .chapter:focus {
+        outline: 0;
+      }
+      .sheet {
+        scroll-margin-top: calc(var(--bar) + 12px);
+      }
+      .chart-name {
+        font-size: 1.02rem;
+        font-weight: 620;
+        margin: 12px 0;
+      }
+      .chart-head {
+        margin-bottom: 19px;
+      }
+      .lead h2 {
+        font-size: clamp(2rem, 2.9vw, 2.55rem);
+        line-height: 1.1;
+        letter-spacing: -0.038em;
+      }
+      .finding {
+        margin-top: 20px;
+        padding-left: 15px;
+        border-left: 3px solid var(--teal);
+      }
+      .finding > span {
+        font-size: 0.79rem;
+        text-transform: uppercase;
+        font-weight: 650;
+        color: var(--tealtext);
+        letter-spacing: 0.08em;
+      }
+      .finding p {
+        margin-top: 4px;
+      }
+      .viz {
+        container-type: inline-size;
+      }
+      .results {
+        font-size: 0.9275rem;
+        --numcol: 119px;
+        --sep: 14px;
+        --dec-width: 60px;
+      }
+      .result {
+        display: grid;
+        grid-template-columns: minmax(100px, 22fr) minmax(0, 32fr) minmax(0, 46fr);
+        gap: 20px;
+        align-items: center;
+        padding: 13px 0;
+        border-top: 1px solid var(--line);
+        line-height: 1.3;
+      }
+      .outcome {
+        font-size: 0.94rem;
+        font-weight: 550;
+        overflow-wrap: anywhere;
+      }
+      .query-list .result {
+        grid-template-columns: 1fr 1.75fr;
+      }
+      .datum {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .datum + .datum {
+        margin-top: 5px;
+      }
+      .datum .rail {
+        min-width: 0;
+        height: 10px;
+        border-radius: 3px;
+      }
+      .datum .symbol {
+        width: 9px;
+        height: 9px;
+      }
+      .datum strong {
+        min-width: var(--dec-width);
+        font-size: 0.94rem;
+        text-align: right;
+      }
+      .scale {
+        color: var(--text);
+        padding-block: 4px 9px;
+        border-top: none;
+        font-size: 0.82rem;
+      }
+      .vaxis,
+      .daxis {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+      }
+      .daxis span:nth-child(2) {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      .effect {
+        display: grid;
+        grid-template-columns: 1fr var(--numcol);
+        align-items: center;
+        text-align: right;
+        gap: var(--sep);
+      }
+      .effect.missing {
+        display: block;
+        color: var(--text);
+        font-size: 0.85rem;
+      }
+      .effect.muted {
+        --c: #737e81;
+        --num: var(--text);
+      }
+      .effect.yt {
+        --c: var(--goldtext);
+      }
+      .range {
+        width: 100%;
+        height: 38px;
+        background: linear-gradient(
+          to right,
+          transparent calc(50% - 0.7px),
+          var(--text) calc(50% - 0.7px) calc(50% + 0.7px),
+          transparent calc(50% + 0.7px)
+        );
+      }
+      .range,
+      .range i,
+      .range b {
+        position: relative;
+      }
+      .range:before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        background: var(--line);
+        height: 1px;
+      }
+
+      .range i,
+      .range b {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        display: block;
+        height: 2px;
+        background: var(--c);
+      }
+      .range b {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 0 0 1.5px var(--bg);
+      }
+      .range i:before,
+      .range i:after {
+        content: "";
+        position: absolute;
+        width: 2px;
+        height: 9px;
+        top: -3.5px;
+        background: var(--c);
+      }
+      .range i:before {
+        left: 0;
+      }
+      .range i:after {
+        right: 0;
+      }
+      .measure {
+        font-variant-numeric: tabular-nums;
+      }
+      .measure small {
+        display: block;
+        color: var(--text);
+        font-size: 0.8275rem;
+        letter-spacing: -0.012em;
+        white-space: nowrap;
+        margin-top: 2px;
+      }
+      .measure strong {
+        font-size: 1rem;
+      }
+      .results.large .result:not(.scale) {
+        padding-block: 19px;
+      }
+      .results.large .datum .rail {
+        height: 15px;
+      }
+      .results.large .datum + .datum {
+        margin-top: 10px;
+      }
+      .results.large strong {
+        font-size: 1.08rem;
+      }
+      .results.large .outcome {
+        font-size: 1.04rem;
+      }
+      .results.large .range {
+        height: 56px;
+      }
+      @media (min-width: 861px) {
+        .chapter {
+          grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+          column-gap: 5%;
+          padding-block: 52px;
+        }
+        .lead {
+          position: sticky;
+          top: calc(var(--bar) + 30px);
+        }
+        .chapter:has(.sheet:not([hidden])) .lead {
+          position: static;
+        }
+      }
+      @media (max-width: 860px) {
+        .lead .finding {
+          grid-column: 1/-1;
+          margin-top: 14px;
+        }
+        .lead h2 {
+          font-size: 2.08rem;
+        }
+        .highlights {
+          padding: 14px 0 24px;
+        }
+        .headline-top {
+          font-size: 1rem;
+        }
+        .headline-top svg {
+          display: none;
+        }
+        #headlines a {
+          padding-inline: 6%;
+          font-size: 0.95rem;
+        }
+      }
+
+      .stacks {
+        border-block: 1px solid var(--line);
+        padding-block: 19px 18px;
+        margin-bottom: 26px;
+      }
+      .stack-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .stack-heading h3 {
+        font-size: 1.02rem;
+        font-weight: 620;
+      }
+      .stack-heading span {
+        color: var(--text);
+        font-size: 0.85rem;
+        white-space: nowrap;
+      }
+      .stackRow {
+        display: grid;
+        grid-template-columns: 86px minmax(0, 1fr) 52px;
+        gap: 9px;
+        align-items: center;
+        font-size: 0.92rem;
+        margin-bottom: 9px;
+      }
+      .stackRow strong {
+        text-align: right;
+      }
+      .strip {
+        display: flex;
+        height: 31px;
+        background: var(--pale);
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .strip > span {
+        cursor: pointer;
+        position: relative;
+      }
+      .strip > span + span {
+        box-shadow: -0.75px 0 0 var(--bg);
+      }
+      .strip .faded {
+        opacity: 0.32;
+      }
+      .strip .lit {
+        box-shadow: inset 0 -3px 0 var(--ink);
+      }
+      .legend {
+        margin: 14px 0 8px;
+        display: flex;
+        gap: 0 15px;
+        flex-wrap: wrap;
+      }
+      .legend button {
+        min-height: 30px;
+        font-size: 0.87rem;
+        font-weight: 450;
+        color: var(--text);
+        gap: 6px;
+      }
+      .legend button:before {
+        content: "";
+        height: 11px;
+        width: 11px;
+        background: var(--swatch);
+        border-radius: 2px;
+        box-shadow: inset 0 0 0 1px #353e4320;
+      }
+      .legend button.lit,
+      .legend button:hover {
+        color: var(--ink);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .selection {
+        background: var(--pale);
+        border-radius: 6px;
+        color: var(--text);
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 3px 14px;
+        font-size: 0.87rem;
+        min-height: 40px;
+        padding: 9px 12px;
+      }
+      .selection b {
+        margin-right: auto;
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .selection .serieslabel {
+        gap: 5px;
+      }
+      .compare-days {
+        padding: 11px 16px;
+        background: var(--tint);
+        border-block: 1px solid var(--line);
+      }
+      .compare-days > div {
+        display: grid;
+        grid-template-columns: 1fr 24% 39%;
+        align-items: center;
+        text-align: right;
+        padding: 4px 0;
+        font-size: 1rem;
+      }
+      .compare-days > div:first-child {
+        font-size: 0.89rem;
+        color: var(--text);
+      }
+      .compare-days > div > :first-child {
+        text-align: left;
+      }
+      .compare-days b {
+        font-weight: 500;
+      }
+      .compare-days strong {
+        font-size: 1.1rem;
+      }
+      @media (max-width: 680px) {
+        #illustration {
+          margin: 0 auto;
+          width: min(73%, 285px);
+        }
+        .hero {
+          padding: 23px 0 15px;
+          gap: 11px;
+        }
+        .intro p {
+          margin: 12px auto;
+        }
+        #headlines {
+          grid-template-columns: 100%;
+          margin-top: 5px;
+        }
+        #headlines a {
+          padding: 12px 0;
+          gap: 6px;
+        }
+        #headlines a + a {
+          border: 0;
+          border-top: 1px solid var(--line);
+        }
+        .headline-top {
+          min-height: 0;
+          font-size: 1.085rem;
+        }
+        .headline-top svg {
+          display: block;
+          width: 53px;
+        }
+        .highlights {
+          padding: 18px 0 8px;
+        }
+        .lead h2 {
+          font-size: 1.9rem;
+        }
+        .lead .finding {
+          padding-left: 11px;
+        }
+        .chapter {
+          scroll-margin-top: 98px;
+        }
+        .chart-head {
+          margin-bottom: 13px;
+        }
+        .eyebrow {
+          line-height: 1.35;
+        }
+      }
+      @container (max-width:685px) {
+        .results {
+          --numcol: 110px;
+          --sep: 8px;
+          --dec-width: 55px;
+        }
+        .result {
+          gap: 12px;
+          grid-template-columns: minmax(0, 22fr) minmax(0, 31fr) minmax(0, 47fr);
+        }
+        .measure small {
+          font-size: 0.78rem;
+        }
+        .scale {
+          font-size: 0.78rem;
+        }
+        .datum {
+          gap: 5px;
+        }
+        .results.large .datum strong {
+          font-size: 0.98rem;
+        }
+      }
+      @container (max-width:565px) {
+        .result,
+        .query-list .result {
+          grid-template-columns: 1fr;
+          gap: 9px;
+        }
+        .result .outcome {
+          font-size: 0.98rem;
+        }
+        .result.scale > span,
+        .scale .vaxis {
+          display: none;
+        }
+        .result.scale .daxis {
+          display: none;
+        }
+        .result.scale .effect {
+          display: flex;
+          text-align: left;
+          width: 100%;
+          justify-content: space-between;
+        }
+        .scale .effect:before {
+          content: "TikTok − YouTube";
+          font-weight: 550;
+        }
+        .datum .rail {
+          height: 9px;
+        }
+        .datum strong {
+          font-size: 0.93rem;
+        }
+        .result .effect:not(.missing) {
+          gap: 16px;
+        }
+        .result:not(.scale) .effect {
+          padding-left: 15px;
+          align-items: center;
+        }
+        .measure {
+          display: flex;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 7px;
+        }
+        .measure small {
+          font-size: 0.8rem;
+        }
+        .measure strong {
+          font-size: 0.93rem;
+        }
+        .result:not(.scale) .effect {
+          grid-template-columns: minmax(0, 1fr) auto;
+        }
+        .range,
+        .results.large .range {
+          height: 22px;
+        }
+        .results.large .result:not(.scale) {
+          padding-block: 12px;
+        }
+        .results.large .datum .rail {
+          height: 11px;
+        }
+        .results.large .datum + .datum {
+          margin-top: 5px;
+        }
+        .stackRow {
+          grid-template-columns: 72px minmax(0, 1fr) 46px;
+          font-size: 0.85rem;
+          gap: 6px;
+        }
+        .legend button {
+          min-height: 34px;
+        }
+        .selection b {
+          flex-basis: 100%;
+        }
+        .stack-heading {
+          align-items: center;
+        }
+        .compare-days {
+          padding: 8px;
+        }
+        .compare-days > div,
+        .compare-days > div:first-child {
+          font-size: 0.85rem;
+        }
+        .compare-days strong {
+          font-size: 0.94rem;
+        }
+      }
+
+      @container (max-width:565px) {
+        .result:not(.scale) .effect {
+          grid-template-columns: minmax(0, 1fr) 120px;
+          gap: 10px;
+        }
+        .measure {
+          flex-direction: column;
+          align-items: flex-end;
+          gap: 0;
+        }
+        .measure small {
+          font-size: 0.83rem;
+        }
+        .measure strong {
+          font-size: 1.02rem;
+        }
+        .range,
+        .results.large .range {
+          height: 32px;
+        }
+        .datum .rail {
+          position: relative;
+          overflow: visible;
+        }
+        .selection .serieslabel {
+          font-size: 0.84rem;
+        }
+        .compare-days > div {
+          grid-template-columns: 1fr 20% 43%;
+        }
+      }
+      @media (max-width: 540px) {
+        .sheet table,
+        .sheet tbody,
+        .sheet thead {
+          display: block;
+        }
+        .sheet tr {
+          display: grid;
+          grid-template-columns: 1fr 1fr 1.15fr;
+          gap: 4px;
+          padding: 6px 0;
+        }
+        .sheet tr:has(> :last-child:nth-child(3)) {
+          grid-template-columns: 1fr 1fr;
+        }
+        .sheet tr > :first-child {
+          grid-column: 1/-1;
+        }
+        .sheet thead th:first-child {
+          display: none;
+        }
+        .sheet td,
+        .sheet th {
+          text-align: left;
+          padding: 2px 0;
+          font-size: 0.85rem;
+          white-space: normal;
+        }
+        .sheet tr th[scope="row"] {
+          font-weight: 650;
+        }
+        .sheet td small {
+          font-size: 0.77rem;
+          margin-left: 0;
+        }
+        .sheet caption {
+          width: 100%;
+          display: block;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1098,6 +1689,7 @@
           <circle cx="7.6" cy="7.6" r="1.1" />
         </symbol>
         <symbol id="time" viewBox="0 0 24 24"><path d="M3 18 8 12l5 2 7-9M3 4v16h18" /></symbol>
+        <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM12 7v5m0 4v.1" /></symbol>
         <symbol id="table" viewBox="0 0 24 24">
           <rect x="2" y="4" width="20" height="16" rx="2" />
           <path d="M2 10h20M2 15h20M10 10v10" />
@@ -1129,6 +1721,10 @@
         </div>
         <div id="illustration" aria-hidden="true"></div>
       </div>
+      <nav class="highlights wrap" aria-labelledby="findings">
+        <h2 id="findings">Key findings</h2>
+        <div id="headlines"></div>
+      </nav>
       <div class="controlbar">
         <div class="wrap settings">
           <div class="choose">
@@ -1139,7 +1735,13 @@
           </div>
           <div class="platforms">
             <span><i class="symbol tt"></i>TikTok</span><span><i class="symbol yt"></i>YouTube Shorts</span
-            ><button class="share-inline" data-action="copy" title="Copy link to this comparison" aria-label="Copy link to this comparison" hidden>
+            ><button
+              class="share-inline"
+              data-action="copy"
+              title="Copy link to this comparison"
+              aria-label="Copy link to this comparison"
+              hidden
+            >
               <svg class="icon"><use href="#link" /></svg>
             </button>
           </div>
@@ -1165,13 +1767,13 @@
       <p class="eyebrow">UCLA · OASIS Lab</p>
       <h2 id="method-title">About the study</h2>
       <p>
-        In September and October 2026, we ran four seven-day rounds with 12 accounts: three per platform and search domain. Each account entered five
-        queries on Day 1, then watched the feed without further searches or active engagement.
+        In September and October 2026, we ran four seven-day rounds with 12 accounts: three per platform and search domain. A researcher entered
+        five queries per account on Day 1. The accounts then watched the feed without further searches or active engagement.
       </p>
       <h3>What counts as a post?</h3>
       <p>
-        We counted each time an account saw a post. The 37,972 usable posts represented 26,749 unique post groups. A related post covered the search
-        domain, even if it didn’t match the exact query.
+        We counted each time an account saw a post. The 37,972 usable posts represented 26,749 unique post groups. A related post covered the
+        search domain, even if it didn’t match the exact query.
       </p>
       <h3>How to read the comparisons</h3>
       <p>
@@ -1180,17 +1782,17 @@
         platform comparisons. Daily estimates keep the seven days together.
       </p>
       <p>
-        Placement AUC measures how often a post with a label ranked ahead of a post without it in the same list. A value of 0.5 means no preference.
-        Only rounds with valid pairs contribute; differences require valid pairs on both platforms.
+        Placement AUC measures how often a post with a label ranked ahead of a post without it in the same list. A value of 0.5 means no
+        preference. Only rounds with valid pairs contribute; differences require valid pairs on both platforms.
       </p>
       <h3>What the labels mean</h3>
       <p>
         Safety stance requires agreement between at least two models. Harm labels cover 37,783 posts. We counted only clear flags for suicide,
-        self-harm, eating disorders, and body image. Violence and sexual content also include borderline flags. Categories can overlap.
+        self-harm, eating disorders, and body image. Violence and sexual content also include borderline flags. Harm categories can overlap.
       </p>
       <p>
-        These are audit results, not live feeds. The comparisons describe what accounts saw, not the causal effect of searching or harm experienced by
-        viewers.
+        These are audit results, not live feeds. The comparisons describe what accounts saw, not the causal effect of searching or harm
+        experienced by viewers.
       </p>
     </dialog>
     <div role="status" id="notice"></div>
@@ -1917,13 +2519,146 @@
             },
           ],
         ];
+        const cats = [
+          "Religion",
+          "Relationships",
+          "Psychology & Wellbeing",
+          "Inspiration",
+          "Animals",
+          "Entertainment",
+          "Comedy",
+          "Sports",
+          "Games and Gaming",
+          "Fashion",
+          "Beauty",
+          "Vehicles",
+          "Government & Public Affairs",
+          "Current Events",
+          "Immigration",
+          "Ads (platform tag)",
+          "All other categories",
+        ];
+        const cols = [
+          "#8f6e8a",
+          "#dc8f74",
+          "#6b9d78",
+          "#b8c98f",
+          "#a08a68",
+          "#c9b9a0",
+          "#e6c56a",
+          "#c6a65a",
+          "#8a93b8",
+          "#e9b5a0",
+          "#d39cb8",
+          "#9a9a9a",
+          "#4a7a6c",
+          "#9cc3b5",
+          "#7aa59b",
+          "#555555",
+          "#e4e1dc",
+        ];
+        const stacks = [
+          [
+            [
+              [
+                0.7293778018686105, 1.7039151509436015, 1.1070571363514665, 0.9378776533415099, 0.06064541511483024, 0.44875357909702274,
+                0.6698480637176722, 0.13424166383438682, 0.08501774659955236, 0, 0.04804460866321733, 0.2804221952014305, 0, 0.02386065514037421,
+                0, 0.6404426306432471, 0.633388819892156,
+              ],
+              [
+                4.358655920761805, 0.5405192666945839, 1.4871920436261785, 2.4653559568669996, 0.7939279486914195, 0.9504310327744088,
+                0.16882765244037076, 0.02386634844868735, 0.03615102558373331, 0.036145326837685385, 0.04877010939133778, 0.011938872970391595,
+                0, 0, 0, 0.6503441626123055, 1.7307195814024046,
+              ],
+            ],
+            [
+              [
+                1.6603486840508863, 4.670994265177671, 0.08434442106396998, 0.7070038863075732, 2.913010038601043, 8.723806344982695,
+                6.138420279510132, 7.967760159059459, 7.817765195797655, 3.859508656021373, 4.022371031553902, 1.4935854385967549,
+                0.3239550274649977, 1.050041446005953, 0.011927480916030535, 25.417643500947296, 15.634621023533533,
+              ],
+              [
+                19.397798541709474, 0.9231465339015132, 0.2656762628937376, 4.167345136531364, 14.996583607342254, 9.317089155128631,
+                2.7162813235047274, 2.5282576185393926, 1.5209841354209797, 1.3654500788793784, 0.27657202462411823, 1.360694301764936,
+                0.09684861045336683, 0.060357479451027096, 0, 16.352084985549837, 11.351984955202953,
+              ],
+            ],
+          ],
+          [
+            [
+              [
+                0.024056044739497975, 0, 0, 0, 0.024056044739497975, 0.157113793816068, 0.03632716717830427, 0, 0, 0, 0, 0, 0.5313780405524082,
+                1.0643803096050184, 0.21750278369305243, 0.02413127413127413, 0.2653170206718778,
+              ],
+              [
+                0.047847250800462975, 0.011990407673860911, 0, 0, 0.1077431556794334, 0.07187363452136425, 0.035776868992522,
+                0.024015818603746606, 0, 0, 0, 0.07159930635822345, 1.2929975224039336, 0.2155653675688828, 0.2513416390662806,
+                0.8367201242646736, 0.6701038235892186,
+              ],
+            ],
+            [
+              [
+                2.075123294381471, 5.446179682177309, 0.26564391900032386, 1.1218262853415069, 3.624353926272792, 11.406139018176148,
+                6.483454984270085, 9.17485683896206, 6.685911239387902, 4.344836545842415, 4.191048435544234, 1.3186057097457218, 0,
+                0.38666562515653957, 0.01203659123736158, 24.465354839062176, 16.653700586314955,
+              ],
+              [
+                14.867650078392451, 0.5145641292351906, 0.13118587981802832, 2.3668039252693185, 18.549883395675007, 8.60689049422656,
+                2.0849786902550673, 3.2538402814263154, 1.0790641196127282, 1.1281303196277364, 0.46692450799037954, 4.563528267321624,
+                0.011990407673860911, 0.13177013689545886, 0, 23.49847735353917, 15.1067430935185,
+              ],
+            ],
+          ],
+        ];
+        const later = [
+          [
+            [
+              [7.24, 5.53, 9.9],
+              [12.4, 10.68, 14.38],
+            ],
+            [
+              [3.33, 2.26, 4.93],
+              [8.9, 7.42, 10.52],
+            ],
+            [
+              [1.58, 0.82, 2.55],
+              [21.02, 17.56, 25.22],
+            ],
+          ],
+          [
+            [
+              [2.31, 1.43, 3.16],
+              [2.23, 1.78, 2.73],
+            ],
+            [
+              [0.28, 0.16, 0.42],
+              [0.47, 0.38, 0.56],
+            ],
+            [
+              [2.12, 1.42, 2.94],
+              [16.25, 11.07, 22.3],
+            ],
+          ],
+        ];
+        const dayOne = [
+          [
+            [8.703824455867059, 18.885618226881647],
+            [3.6856636214675316, 10.132619359012022],
+            [1.9278486079624102, 9.311126561540704],
+          ],
+          [
+            [2.554340850215789, 12.020693512304252],
+            [0.4244728536091689, 4.67281879194631],
+            [1.8804981656000646, 6.599552572706935],
+          ],
+        ];
         const rel = "Related to the search";
 
         const $ = (s) => document.querySelector(s),
           $$ = (s) => [...document.querySelectorAll(s)];
         const names = ["TikTok", "YouTube"],
           cls = ["tt", "yt"],
-          ids = ["relevance", "categories", "stance", "by-day"];
+          ids = ["relevance", "categories", "stance", "harm", "by-day"];
         const icon = (id) => `<svg class="icon" aria-hidden="true"><use href="#${id}"/></svg>`;
         const platform = (i) => `<span class="serieslabel"><i class="symbol ${cls[i]}"></i>${names[i]}</span>`;
         const fmt = (n, digits = 1, pct = true, plus = false) =>
@@ -1933,77 +2668,27 @@
         const select = (k, title, opts) =>
           `<select aria-label="${title}" data-field="${k}">${opts.map((x, i) => `<option value="${i}" ${st[k] === i ? "selected" : ""}>${x}</option>`).join("")}</select>`;
         const head = (a, b) => `<div class="chart-head">${a}${b}</div>`;
-        const study = () => ({ d: 0, mode: 0, cat: 1, other: 0, scope: 0, measure: 0, all: 0, day: 0, track: 0 });
+        const study = () => ({ d: 0, mode: 0, cat: 1, other: 0, scope: 0, measure: 0, hscope: 0, hmeasure: 0, all: 0, day: 0, track: 0 });
         let st = study(),
           timer = 0;
         const opened = new Set();
         const surfaces = ["Search results", "Feed"],
           aucNote =
             "Placement AUC is the probability that a post with the label appears before one without it in the same list. At 0.50, neither comes first more often.";
+
         function table(i, rows, caption, digits, auc) {
-          const gap = i === 1 || i === 2 || (i === 0 && st.mode !== 2),
+          const gap = i === 1 || i === 2 || i === 3 || (i === 0 && st.mode !== 2),
             hasCI = i !== 0 || st.mode !== 2;
           function cell(x, diff) {
             if (!x) return "<td>—</td>";
-            const n = auc && diff && x.some((y) => Number(y.toFixed(2)) !== y) ? 3 : digits;
+            const n = diff ? gapDecimals(x, digits, auc) : digits;
             return `<td>${fmt(x[0], n, !auc && !diff, diff)}${x.length === 3 ? `<small>[${fmt(x[1], n, false)}, ${fmt(x[2], n, false)}]</small>` : ""}</td>`;
           }
           return `<div class="sheet" id="data${i}" ${opened.has(i) ? "" : "hidden"}>
  <div tabindex="0" role="region" aria-label="${caption}"><table><caption>${caption} · ${st.d ? "Politics" : "Mental-health"} accounts</caption>
- <thead><tr><th scope="col">${["Comparison", "Category", "Label", "Day"][i]}</th><th scope="col">${platform(0)}</th><th scope="col">${platform(1)}</th>${gap ? `<th scope="col">Difference${auc ? "" : " (pp)"}</th>` : ""}</tr></thead>
+ <thead><tr><th scope="col">${["Comparison", "Category", "Stance", "Harm flag", "Day"][i]}</th><th scope="col">${platform(0)}</th><th scope="col">${platform(1)}</th>${gap ? `<th scope="col">Difference${auc ? "" : " (pp)"}</th>` : ""}</tr></thead>
  <tbody>${rows.map(([label, values]) => `<tr><th scope="row">${label}</th>${cell(values[0])}${cell(values[1])}${gap ? cell(values[2], true) : ""}</tr>`).join("")}</tbody></table></div>
  <p class="subtext">${gap ? `Differences are TikTok minus YouTube${auc ? "" : " in percentage points (pp)"}, calculated before rounding. ` : ""}${hasCI ? "Brackets show 95% confidence intervals where available." : "Results for each query are pooled across rounds."}${auc ? " Differences use rounds with valid pairs on both platforms. A dash means there were no valid pairs." : ""}</p></div>`;
-        }
-        function section(i, title, summary, viz, rows, caption, digits = 1, auc = false) {
-          const tab = opened.has(i);
-          return `<div class="lead"><div class="eyebrow">${icon(["search", "topics", "labels", "time"][i])}${["Relevance", "Topic categories", "Stance and harm", "Over the week"][i]}</div>
- <h2 id="title${i}">${title}</h2><p>${summary}</p>
- <button class="details" data-table="${i}" aria-expanded="${tab}" aria-controls="data${i}">${icon("table")}${tab ? "Hide table" : i === 0 && st.mode === 2 ? "View query table" : "View data and 95% CIs"}</button></div>
- <div class="viz">${viz}</div>${table(i, rows, caption, digits, auc)}`;
-        }
-        function bar(x, j, cap) {
-          return `<div class="rail ${cls[j]} ${cap === 1 ? "auc" : ""}">${x ? `<i style="width:${(x[0] * 100) / cap}%"></i>` : ""}</div>`;
-        }
-        function pairs(rows, cap, digits, groups = {}) {
-          return `<div class="matrix"><div class="pair columns"><span></span><span></span>${platform(0)}${platform(1)}</div>
- ${rows.map(([label, v], k) => `${groups[k] ? `<h3 class="group">${groups[k]}</h3>` : ""}<div class="pair item"><span>${label}</span><div class="rails" aria-hidden="true">${bar(v[0], 0, cap)}${bar(v[1], 1, cap)}</div>${cls.map((c, j) => `<strong class="${c}"><span class="sr">${names[j]} </span>${fmt(v[j]?.[0], digits, cap !== 1)}</strong>`).join("")}</div>`).join("")}</div>`;
-        }
-        function relevance() {
-          const { d, mode } = st;
-          const title =
-            mode === 2
-              ? d
-                ? "The widest gap was for “Travel ban countries.”"
-                : "“Great depression” mostly returned posts outside mental health."
-              : mode === 1
-                ? d
-                  ? "YouTube ranked related politics posts earlier in search."
-                  : "In search, both platforms tended to put related posts first."
-                : "TikTok showed more related posts in search. YouTube showed more in the feed.";
-          const rows = mode === 2 ? Object.entries(query[d]) : surfaces.map((label, i) => [label, main[d][rel][i][mode]]);
-          const label = mode === 1 ? "Placement AUC" : "Share of related posts";
-          const controls = head(`<h3>${label}</h3>`, segment("mode", "Relevance measure", ["Share", "Placement", "By query"]));
-          const viz =
-            mode === 2
-              ? pairs(rows, 100, 1)
-              : rows
-                  .map(
-                    ([l, v]) =>
-                      `<div class="compare"><h3>${l}<span>${l === "Feed" ? "Days 1–7" : "Day 1"}</span></h3>${names.map((_, i) => `<div class="row">${platform(i)}${bar(v[i], i, mode ? 1 : 100)}<strong class="${cls[i]}">${fmt(v[i][0], mode ? 2 : 1, !mode)}</strong></div>`).join("")}</div>`
-                  )
-                  .join("");
-          return section(
-            0,
-            title,
-            mode === 1
-              ? aucNote
-              : `We counted posts about ${d ? "politics or public policy" : "mental health"} as related, even if they didn’t match the exact query.`,
-            controls + viz,
-            rows,
-            label + (mode === 2 ? " by query" : ""),
-            mode === 1 ? 2 : 1,
-            mode === 1
-          );
         }
 
         // Original paired landscapes for the study cover. All dimensions in the cover's viewBox.
@@ -2043,7 +2728,7 @@
               '" mask="url(#fade)">' +
               series(
                 36,
-                (i, t) => '<path d="' + path(t) + '" stroke-width="' + (i % 4 === 0 ? 1.5 : 0.9) + '" opacity="' + (0.28 + 0.55 * t) + '"/>'
+                (i, t) => '<path d="' + path(t) + '" stroke-width="' + (i % 4 === 0 ? 1.5 : 0.9) + '" opacity="' + (0.28 + 0.55 * t) + '"/>',
               ) +
               "</g>"
             );
@@ -2063,7 +2748,7 @@
                 round(4 * Math.sin(t * 7)) +
                 ' 93 -3t95 0" fill="none" stroke="' +
                 cream +
-                '" opacity=".35"/>'
+                '" opacity=".35"/>',
             );
             const birds = series(
               5,
@@ -2076,7 +2761,7 @@
                 (0.39 + (i % 3) * 0.21) +
                 ')" stroke="' +
                 shade +
-                '" stroke-width="1.6" fill="none"/>'
+                '" stroke-width="1.6" fill="none"/>',
             );
             const sun = '<circle cx="' + (j ? 115 : 62) + '" cy="' + (j ? 103 : 95) + '" r="' + (j ? 36 : 30) + '" fill="' + cream + '"/>';
             const hills = j
@@ -2096,7 +2781,7 @@
                     cream +
                     '" stroke-width="' +
                     (i % 4 ? 1 : 2) +
-                    '" opacity=".7"/>'
+                    '" opacity=".7"/>',
                 ) +
                 land("M-4 149 25 156 36 172 53 176 64 188 86 194 90 201 110 204 78 207 61 215 45 218 34 225 -5 230", deep) +
                 land("M-4 196 Q25 202 36 225 Q85 238 182 205", shade) +
@@ -2116,7 +2801,7 @@
                     (0.25 + 0.55 * Math.sin(i * 1.7) ** 2) +
                     ')" fill="' +
                     shade +
-                    '"/>'
+                    '"/>',
                 ) +
                 land("M-4 172Q38 184 57 210 T184 219", night);
             const contours = series(
@@ -2132,7 +2817,7 @@
                 (232 + i * 2) +
                 '" fill="none" opacity=".18" stroke="' +
                 haze +
-                '"/>'
+                '"/>',
             );
             return (
               '<g clip-path="url(#screen)"><path fill="url(#sky' +
@@ -2167,121 +2852,369 @@
             "</svg>";
         }
 
+        function headlines() {
+          const path = Object.values(daily[1])[0][1]
+            .map(([p], i) => `${i * 13 + 3},${(33 - p * 2.35).toFixed(2)}`)
+            .join(" ");
+          const plots = [
+            `<path d="M42 1v34" stroke="var(--text)" stroke-opacity=".45"/><rect x="42" y="5" width="38" height="10" rx="2" fill="var(--teal)"/><rect x="29.6" y="21" width="12.4" height="10" rx="2" fill="var(--gold)"/>`,
+            `<rect x="2" y="5" width="25.12" height="10" rx="2" fill="var(--teal)"/><rect x="2" y="21" width="77" height="10" rx="2" fill="var(--gold)"/>`,
+            `<polyline points="${path}" stroke="var(--gold)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>${path
+              .split(" ")
+              .map((p) => `<circle cx="${p.split(",")[0]}" cy="${p.split(",")[1]}" r="2.9" fill="var(--gold)"/>`)
+              .join("")}`,
+          ];
+          const items = [
+            [
+              "mental-health/relevance/both/0/1",
+              "Search and feed",
+              "For mental-health accounts, the share of related posts was <b>17.8 points higher</b> on TikTok in search but <b>5.8 points lower</b> in the feed.",
+            ],
+            [
+              "mental-health/stance/search/0/1",
+              "Stance and harm",
+              "Potentially supportive posts made up <b>26.5%</b> of mental-health search results on YouTube, compared with <b>8.7%</b> on TikTok.",
+            ],
+            [
+              "politics/replay/1/0",
+              "Over the week",
+              "On YouTube’s politics accounts, related posts made up <b>12.0%</b> of the feed on Day 1 and <b>2.2%</b> on average over Days 2–7.",
+            ],
+          ];
+          $("#headlines").innerHTML = items
+            .map(
+              ([link, title, body], i) =>
+                `<a href="#${link}"><span class="headline-top"><span><small>RQ${i + 1}</small>${title}</span><svg viewBox="0 0 84 36" aria-hidden="true">${plots[i]}</svg></span><span>${body}</span></a>`,
+            )
+            .join("");
+        }
+
+        function chapter(i, title, summary, chart, rows, caption, digits = 1, auc = false) {
+          const tab = opened.has(i);
+          const disp = i === 0 && st.mode === 2 ? "View query table" : "View data and 95% CIs";
+          return `<div class="lead">
+ <div class="eyebrow">${icon(["search", "topics", "labels", "shield", "time"][i])}${["RQ1 · Relevance", "RQ1 · Topic categories", "RQ2 · " + (st.d ? "Party" : "Safety") + " stance", "RQ2 · Harm flags", "RQ3 · Over the week"][i]}</div>
+ <h2 id="title${i}">${title}</h2>
+ <div class="finding"><span>Key finding</span><p>${summary}</p></div>
+ <button class="details" data-table="${i}" aria-expanded="${tab}" aria-controls="data${i}">${icon("table")}${tab ? "Hide table" : disp}</button>
+ </div>
+ <div class="viz">${chart}</div>${table(i, rows, caption, digits, auc)}`;
+        }
+        const gapDecimals = (x, d, auc) => (auc && x?.some((y) => Number(y.toFixed(2)) !== y) ? 3 : d);
+        function comparisons(rows, digits, { auc = false, queryOnly = false, large = false, cap = null } = {}) {
+          const maxVal = Math.max(...rows.flatMap(([, v]) => v.slice(0, 2).map((x) => x?.[0] ?? 0)));
+          const total = auc ? 1 : (cap ?? (maxVal > 50 ? 100 : maxVal > 10 ? Math.ceil(maxVal / 10) * 10 : Math.max(1, Math.ceil(maxVal))));
+          const extent = Math.max(...rows.flatMap(([, v]) => (v[2] || [0]).map(Math.abs)));
+          const limit = auc
+            ? ([0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1].find((t) => t >= extent) ?? 1)
+            : ([0.5, 1, 2, 4, 5, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100].find((t) => t >= extent) ?? 100);
+          const x = (v) => 50 + (v * 50) / limit;
+          function gap(v) {
+            if (!v) return '<div class="effect missing">No valid pairs</div>';
+            const [est, lo, hi] = v;
+            const color = lo == null || (lo <= 0 && hi >= 0) ? "muted" : est > 0 ? "tt" : "yt";
+            const dp = gapDecimals(v, digits, auc);
+            return `<div class="effect ${color}"><div class="range" aria-hidden="true">${lo == null ? "" : `<i style="left:${x(lo)}%;width:${x(hi) - x(lo)}%"></i>`}<b style="left:${x(est)}%"></b></div>
+  <div class="measure"><strong>${fmt(est, dp, false, true)}</strong>
+  <small>${lo == null ? "No interval" : `[${fmt(lo, dp, false)}, ${fmt(hi, dp, false)}]`}</small></div></div>`;
+          }
+          const markup = rows
+            .map(
+              ([label, v]) => `<div class="result">
+ <div class="outcome">${label}</div>
+ <div class="values">${cls.map((c, i) => `<div class="datum ${c}"><i class="symbol ${c}" aria-hidden="true"></i><span class="sr">${names[i]} </span><div class="rail ${auc ? "auc" : ""}" aria-hidden="true">${v[i] ? `<i style="width:${(100 * v[i][0]) / total}%"></i>` : ""}</div><strong>${fmt(v[i]?.[0], digits, !auc)}</strong></div>`).join("")}</div>
+ ${queryOnly ? "" : gap(v[2])}</div>`,
+            )
+            .join("");
+          const h = queryOnly
+            ? ""
+            : `<div class="result scale"><span></span><div class="vaxis"><span>${auc ? "AUC" : "Share"}</span><span>0 – ${total}${auc ? "" : "%"}</span></div>
+ <div class="effect"><div class="daxis"><span>−${limit}</span><span>0</span><span>+${limit}</span></div><span>Δ${auc ? " AUC" : " (pp)"} · 95% CI</span></div></div>`;
+          const notes = queryOnly
+            ? "Results for each query are pooled across rounds."
+            : `Δ = TikTok minus YouTube${auc ? "" : " in percentage points (pp)"}. ${rows.some(([, v]) => !v[2]) ? "A dash means there were no valid pairs. " : ""}Gray marks intervals that include zero${rows.some(([, v]) => v[2]?.length === 1) ? " or missing intervals" : ""}.`;
+          return `<div class="results ${queryOnly ? "query-list" : ""} ${large ? "large" : ""}">${h}${markup}</div><p class="subtext">${notes}</p>`;
+        }
+        function relevance() {
+          const { d, mode } = st;
+          const isAuc = mode === 1,
+            q = mode === 2;
+          const rows = q ? Object.entries(query[d]) : surfaces.map((l, i) => [l, main[d][rel][i][mode]]);
+          const title = q
+            ? d
+              ? "The widest gap was for “Travel ban countries.”"
+              : "“Great depression” stood out."
+            : isAuc
+              ? d
+                ? "YouTube ranked related posts earlier in search."
+                : "Both platforms tended to rank related results earlier."
+              : "TikTok led in search. YouTube led in the feed.";
+          const findings = q
+            ? d
+              ? "All TikTok results for that query were related to politics, compared with <b>34.7%</b> on YouTube."
+              : "Only <b>4.2%</b> of TikTok results and <b>13.3%</b> of YouTube results for this query were related to mental health."
+            : isAuc
+              ? d
+                ? "A related result ranked above an unrelated one in <b>70%</b> of pairs on YouTube and <b>59%</b> on TikTok."
+                : "Search AUC was <b>0.58</b> on TikTok and <b>0.62</b> on YouTube. The difference was not statistically significant."
+              : `TikTok’s share of related posts was <b>${fmt(rows[0][1][2][0], 1, false)} points higher</b> in search and <b>${fmt(-rows[1][1][2][0], 1, false)} points lower</b> in the feed.`;
+          const titleChart = isAuc ? "Placement of related posts" : "Share of related posts";
+          const context = isAuc
+            ? aucNote
+            : `Related means the post covered ${d ? "politics or public policy" : "mental health"}, even if it didn’t match the exact query.`;
+          const controls = head(`<h3>${titleChart}</h3>`, segment("mode", "Relevance measure", ["Share", "Placement", "By query"]));
+          return chapter(
+            0,
+            title,
+            findings,
+            controls + comparisons(rows, isAuc ? 2 : 1, { auc: isAuc, queryOnly: q, large: !q, cap: 100 }) + `<p class="subtext">${context}</p>`,
+            rows,
+            titleChart + (q ? " by query" : ""),
+            isAuc ? 2 : 1,
+            isAuc,
+          );
+        }
+
+        function stacksView() {
+          const { d, other } = st;
+          const pair = stacks[d][other],
+            totals = pair.map((s) => s.reduce((a, b) => a + b, 0));
+          const cap = other ? 100 : d ? 4 : 15;
+          const order = cats
+            .map((_, i) => i)
+            .filter((i) => pair.some((row) => row[i] > 0))
+            .sort((a, b) => Math.max(pair[0][b], pair[1][b]) - Math.max(pair[0][a], pair[1][a]));
+          const bars = pair
+            .map(
+              (s, j) => `<div class="stackRow">${platform(j)}
+ <div class="strip">${s.map((v, k) => (v > 0 ? `<span style="width:${(v * 100) / cap}%;background:${cols[k]}" data-band="${k}" title="${cats[k]} · ${fmt(v, 2)}"><span class="sr">${cats[k]}: ${fmt(v, 2)}. </span></span>` : "")).join("")}</div>
+ <strong class="${cls[j]}">${fmt(totals[j])}</strong></div>`,
+            )
+            .join("");
+          const legend = order
+            .map(
+              (k) =>
+                `<button data-band="${k}" aria-pressed="false" style="--swatch:${cols[k]}">${cats[k] === "Ads (platform tag)" ? "Ads" : cats[k]}</button>`,
+            )
+            .join("");
+          return `<div class="stacks"><div class="stack-heading"><h3>${other ? "Not-related" : "Related"} posts as a share of all feed posts</h3><span>0 – ${cap}%</span></div>${bars}
+ <div class="inspect"><div class="legend" role="group" aria-label="Highlight a category">${legend}</div>
+ <div class="selection" role="status"></div></div></div>`;
+        }
+        let selected = null;
+        function highlight(k = selected) {
+          const box = $(".stacks");
+          if (!box) return;
+          const actual = k != null ? Number(k) : null;
+          box.querySelectorAll("[data-band]").forEach((el) => {
+            el.classList.toggle("faded", actual !== null && actual !== +el.dataset.band);
+            el.classList.toggle("lit", actual === +el.dataset.band);
+            if (el.tagName === "BUTTON") el.setAttribute("aria-pressed", selected === +el.dataset.band);
+          });
+          const pair = stacks[st.d][st.other];
+          $(".selection").innerHTML =
+            actual == null
+              ? "Select a category to compare its share of all feed posts."
+              : `<b>${cats[actual]}</b> ${pair.map((s, j) => `<span>${platform(j)} <strong class="${cls[j]}">${s[actual] > 0 && s[actual] < 0.005 ? "&lt;0.01%" : fmt(s[actual], 2)}</strong></span>`).join("")}`;
+        }
         function topics() {
           const { d, cat, other, all } = st;
-          const titles = [
-            ["Psychology and wellbeing led on both platforms.", "Immigration led search results on both platforms."],
-            ["Relationships led on TikTok. Religion led on YouTube.", "Current events led on TikTok. Ads led on YouTube."],
-            ["History was the most common topic on both platforms.", "Almost all unrelated TikTok search results were ads."],
-            ["Religion was more common on YouTube, gaming on TikTok.", "Ads made up about a quarter of posts on both platforms."],
+          const findings = [
+            [
+              [
+                "Psychology and wellbeing led on both platforms.",
+                "Psychology & Wellbeing",
+                "of related search results covered psychology and wellbeing",
+              ],
+              ["Immigration led on both platforms.", "Immigration", "of related search results were about immigration"],
+            ],
+            [
+              ["Relationships led on TikTok. Religion led on YouTube.", "Religion", "of related feed posts were about religion"],
+              ["Current events led on TikTok. Ads led on YouTube.", "Current Events", "of related feed posts covered current events"],
+            ],
+            [
+              ["History led on both platforms.", "History", "of search results unrelated to mental health covered history"],
+              ["Almost all unrelated TikTok results were ads.", "Ads (platform tag)", "of search results unrelated to politics were ads"],
+            ],
+            [
+              ["Religion was more common on YouTube.", "Religion", "of feed posts unrelated to mental health were about religion"],
+              ["Animals were more common on YouTube.", "Animals", "of feed posts unrelated to politics were about animals"],
+            ],
           ];
           const k = 2 * other + cat;
-          const rows = Object.entries(category[k][d]).sort(([, a], [, b]) => Math.max(b[0][0], b[1][0]) - Math.max(a[0][0], a[1][0]));
+          const [title, label, summary] = findings[k][d],
+            data = category[k][d],
+            v = data[label];
+          const rows = Object.entries(data).sort(([, a], [, b]) => Math.max(b[0][0], b[1][0]) - Math.max(a[0][0], a[1][0]));
           const options = ["Related posts", "Not-related posts"];
           const controls = head(segment("cat", "Category comparison", ["Search", "Feed"]), select("other", "Posts to compare", options));
           const more =
             rows.length > 5
-              ? `<button class="expand" data-action="more" aria-expanded="${!!all}">${all ? "Show top 5" : `Show all ${rows.length} rows`}</button>`
+              ? `<button class="expand" data-action="more" aria-expanded="${!!all}">${all ? "Show top 5 categories" : `Show all ${rows.length} categories`}</button>`
               : "";
-          const summary = `Each share is a percentage of ${cat ? "feed posts" : "search results"} ${other ? "not " : ""}related to the search. Platform-tagged ads are counted separately.`;
-          return section(
+          const lead = (!d && k === 1) || k === 3;
+          const copy = `On ${lead ? "YouTube" : "TikTok"}, <b>${fmt(v[lead ? 1 : 0][0])}</b> ${summary}, compared with <b>${fmt(v[lead ? 0 : 1][0])}</b> on ${lead ? "TikTok" : "YouTube"}.`;
+          const part = `Among ${other ? "not-related" : "related"} ${cat ? "feed posts" : "search results"}`;
+          return chapter(
             1,
-            titles[k][d],
-            summary,
-            controls + pairs(all ? rows : rows.slice(0, 5), 100, 1) + more,
-            rows,
-            `${options[other]} · ${surfaces[cat]}`
-          );
-        }
-        function labels() {
-          const { d, scope, measure } = st,
-            auc = measure === 2;
-          const rows = Object.entries(main[d])
-            .slice(1)
-            .map(([l, v]) => [l, v[scope][measure]]);
-          const options = ["All eligible posts", "Related posts", "Placement AUC"];
-          const controls = head(
-            segment("scope", "Stance and harm comparison", ["Search", "Feed"]),
-            select("measure", "Stance and harm measure", options)
-          );
-          const cap = auc ? 1 : Math.ceil(Math.max(...rows.flatMap(([, v]) => v.slice(0, 2).map((x) => x[0]))) / 5) * 5;
-          const title = auc
-            ? d
-              ? scope
-                ? "Where did posts with a party position appear?"
-                : "YouTube put anti-Republican posts earlier in search."
-              : "Where did potentially supportive posts appear?"
-            : d
-              ? scope
-                ? measure
-                  ? "Violence flags were more common among related posts on TikTok."
-                  : "Party positions were rare in both feeds."
-                : "Opposition to Republicans was the most common party stance."
-              : "YouTube showed a larger share of potentially supportive posts.";
-          const summary = auc
-            ? aucNote
-            : `${measure ? "Only related posts are included." : "Stance is assessed on related posts, but shares use all eligible posts."} Harm flags describe visible content, not effects on viewers.`;
-          const bars = pairs(rows, cap, 2, { 0: d ? "Party stance" : "Safety stance", [rows.length - 3]: "Harm flags" });
-          return section(
-            2,
             title,
-            summary,
-            controls +
-              bars +
-              `<p class="subtext">${auc ? "A dash means there were no valid pairs." : `Bars range from 0 to ${cap}%.`} Harm flags can overlap.</p>`,
+            copy,
+            controls + (cat ? stacksView() : "") + `<h3 class="chart-name">${part}</h3>` + comparisons(all ? rows : rows.slice(0, 5), 1) + more,
             rows,
-            `${options[measure]} · ${surfaces[scope]}`,
-            2,
-            auc
+            `${options[other]} · ${surfaces[cat]}`,
           );
         }
+
+        function labels(harm) {
+          const { d } = st,
+            surface = harm ? "hscope" : "scope",
+            metric = harm ? "hmeasure" : "measure";
+          const s = st[surface],
+            m = st[metric],
+            auc = m === 2;
+          const list = Object.entries(main[d]);
+          const rows = (harm ? list.slice(-3) : list.slice(1, -3)).map(([l, v]) => [l, v[s][m]]);
+          const denominator = (m === 1 ? "related " : "") + (s ? "feed posts" : "search results");
+          const opts = ["All eligible posts", "Related posts", "Placement AUC"];
+          const controls = head(
+            segment(surface, harm ? "Harm comparison" : "Stance comparison", ["Search", "Feed"]),
+            select(metric, harm ? "Harm measure" : "Stance measure", opts),
+          );
+          let title, copy;
+          function value(k, j) {
+            return `<b>${fmt(rows[k][1][j]?.[0], auc ? 2 : 1, !auc)}</b>`;
+          }
+          if (!harm) {
+            if (auc) {
+              title = d
+                ? s
+                  ? "Party positions were rare in the feed."
+                  : "Anti-Republican posts ranked earlier on YouTube."
+                : s
+                  ? "Supportive posts tended to appear early."
+                  : "YouTube placed supportive posts earlier in search.";
+              copy = d
+                ? `Anti-Republican posts had a placement AUC of ${value(1, 1)} on YouTube and ${value(1, 0)} on TikTok.${s ? " Only a few posts took each position." : ""}`
+                : `For potentially supportive posts, placement AUC was ${value(0, 0)} on TikTok and ${value(0, 1)} on YouTube.`;
+            } else if (!d) {
+              title = "YouTube showed a larger share of potentially supportive posts.";
+              copy = `These made up ${value(0, 1)} of ${denominator} on YouTube and ${value(0, 0)} on TikTok.`;
+            } else if (!s) {
+              title = "Opposition to Republicans led on both platforms.";
+              copy = `Anti-Republican posts made up ${value(1, 0)} of ${denominator} on TikTok and ${value(1, 1)} on YouTube. The difference was not statistically significant.`;
+            } else {
+              title = m ? "Opposition to Republicans was the most common party position." : "Few feed posts took a party position.";
+              copy = m
+                ? `Anti-Republican posts accounted for ${value(1, 1)} of related posts on YouTube and ${value(1, 0)} on TikTok.`
+                : `Each of the four positions made up <b>less than 0.6%</b> of feed posts on either platform.`;
+            }
+          } else if (auc) {
+            title = d && !s ? "Where did posts flagged for violence appear?" : "Where did sexual content flags appear?";
+            const k = d && !s ? 0 : 1;
+            copy = `For ${k ? "sexual content" : "violence"} flags, placement AUC was ${value(k, 0)} on TikTok and ${value(k, 1)} on YouTube. The difference was not statistically significant.`;
+          } else if (d && !s) {
+            title = "TikTok showed more posts flagged for violence.";
+            copy = `Violence flags accounted for ${value(0, 0)} of ${denominator} on TikTok and ${value(0, 1)} on YouTube.`;
+          } else if (!s) {
+            title = "The largest gap involved self-harm, eating disorders, and body image.";
+            copy = `The model flagged ${value(2, 0)} of ${denominator} on TikTok and ${value(2, 1)} on YouTube for suicide, self-harm, eating disorders, or body image.`;
+          } else if (d && !m) {
+            title = "The platform gap depended on the category.";
+            copy = `Violence flags were more common on YouTube (${value(0, 1)} vs. ${value(0, 0)}), while sexual content flags were more common on TikTok (${value(1, 0)} vs. ${value(1, 1)}).`;
+          } else if (d) {
+            title = "Violence was the most frequent flag.";
+            copy = `Among related feed posts, ${value(0, 0)} on TikTok and ${value(0, 1)} on YouTube were flagged for violence. The difference was not statistically significant.`;
+          } else {
+            title = "Sexual content flags were more common on TikTok.";
+            copy = `The model flagged ${value(1, 0)} of ${denominator} on TikTok and ${value(1, 1)} on YouTube for sexual content.`;
+          }
+          const group = harm ? "Harm flags" : d ? "Party stance" : "Safety stance";
+          const context = auc
+            ? aucNote
+            : harm
+              ? "Model flags can overlap. Only clear flags count for suicide, self-harm, eating disorders, and body image. The other two categories include borderline flags."
+              : `Stance was assessed on related posts. Shares use ${m ? "related" : "all eligible"} ${s ? "feed posts" : "search results"}, including posts ${d ? "without an explicit party position" : "labeled neither or with insufficient evidence"}.`;
+          return chapter(
+            harm ? 3 : 2,
+            title,
+            copy,
+            controls + comparisons(rows, 2, { auc }) + `<p class="subtext">${context}</p>`,
+            rows,
+            `${group} · ${surfaces[s]} · ${opts[m]}`,
+            2,
+            auc,
+          );
+        }
+
         function trend() {
           const { d, track, day } = st,
             entries = Object.entries(daily[d]),
             [label, values] = entries[track];
+
+          const first = dayOne[d][track][1],
+            rest = later[d][track][1][0];
           const title =
-            track === 0
-              ? d
-                ? "On YouTube, related posts fell from 12% to 3% in a day."
-                : "On YouTube, the share of related posts nearly halved."
+            track === 2
+              ? "Religion took up more of YouTube’s feed later in the week."
               : track === 1
                 ? d
-                  ? "After Day 1, fewer than 1% of posts took a party position."
+                  ? "Party positions were most common on Day 1 on YouTube."
                   : "YouTube showed more potentially supportive posts every day."
-                : "Religion took up more of YouTube’s feed by Day 7.";
-          const summary =
+                : "Related posts peaked on Day 1 on YouTube.";
+          const caption =
             track === 2
-              ? "These posts were about religion but not related to the search. Shares use all usable feed posts."
-              : "Day 1 shows the feed right after the searches. Accounts watched the feed for six more days without searching again.";
+              ? "Religious posts unrelated to the search"
+              : track === 1
+                ? d
+                  ? "Posts taking a party position"
+                  : "Potentially supportive posts"
+                : "Related posts";
+          const summary = `${caption} made up <b>${fmt(first)}</b> of YouTube’s feed on Day 1 and <b>${fmt(rest)}</b> on average over Days 2–7.${track === 0 ? " TikTok’s change was not statistically significant." : ""}`;
+          const contrast = `<div class="compare-days"><div><b>Feed posts</b><span>Day 1</span><span>Days 2–7 mean</span></div>${values.map((s, i) => `<div class="${cls[i]}">${platform(i)}<strong>${fmt(dayOne[d][track][i])}</strong><strong>${fmt(later[d][track][i][0])}</strong></div>`).join("")}</div>`;
+
           const rows = values[0].map((a, j) => ["Day " + (j + 1), [a, values[1][j]]]);
           const controls = head(
             "<h3>Share of feed posts</h3>",
             select(
               "track",
               "Daily measure",
-              entries.map((a) => a[0])
-            )
+              entries.map((a) => a[0]),
+            ),
           );
           const max = Math.ceil(Math.max(...values.flatMap((s) => s.map((x) => x[0]))) / 4) * 4;
           const pos = (v) => 100 - (100 * v) / max;
           const lines = values
             .map(
-              (series, j) => `<polyline class="${cls[j]}" fill="none" points="${series.map(([v], i) => `${(i * 100) / 6},${pos(v)}`).join(" ")}" />`
+              (series, j) =>
+                `<polyline class="${cls[j]}" fill="none" points="${series.map(([v], i) => `${(i * 100) / 6},${pos(v)}`).join(" ")}" />`,
             )
             .join("");
           const axis = Array.from(
             { length: 5 },
-            (_, i) => `<div class="tick" style="top:${25 * i}%"><span>${(max * (4 - i)) / 4}%</span></div>`
+            (_, i) => `<div class="tick" style="top:${25 * i}%"><span>${(max * (4 - i)) / 4}%</span></div>`,
           ).join("");
           const cursor = rows
             .map(
               ([l, v], i) =>
-                `<button class="slice" aria-label="${l}, TikTok ${fmt(v[0][0], 2)}, YouTube ${fmt(v[1][0], 2)}" aria-pressed="${day === i}" data-day="${i}" style="left:${(i * 100) / 6}%"><span>${i + 1}</span>${v.map(([value], j) => `<i class="symbol ${cls[j]}" style="top:${pos(value)}%"></i>`).join("")}</button>`
+                `<button class="slice" aria-label="${l}, TikTok ${fmt(v[0][0], 2)}, YouTube ${fmt(v[1][0], 2)}" aria-pressed="${day === i}" data-day="${i}" style="left:${(i * 100) / 6}%"><span>${i + 1}</span>${v.map(([value], j) => `<i class="symbol ${cls[j]}" style="top:${pos(value)}%"></i>`).join("")}</button>`,
             )
             .join("");
           const chart = `<div class="plot">${axis}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${lines}</svg>${cursor}</div>`;
           const replay = `<div class="timeline-tools"><button data-action="play" aria-label="Play week"><i></i>Play week</button><div class="readout" aria-live="polite"></div></div>`;
-          return section(3, title, summary, controls + chart + replay, rows, label + " · Feed", 2);
+          rows.push(["Days 2–7 mean", later[d][track]]);
+          return chapter(
+            4,
+            title,
+            summary,
+            controls +
+              contrast +
+              chart +
+              replay +
+              '<p class="subtext">Day 1 was the feed session after the searches. Accounts did not search again on Days 2–7.</p>',
+            rows,
+            label + " · Feed",
+            2,
+          );
         }
         function dayReadout() {
           const pair = Object.values(daily[st.d])[st.track];
@@ -2290,17 +3223,18 @@
             pair
               .map(
                 (p, i) =>
-                  `<strong class="${cls[i]}"><i class="symbol ${cls[i]}"></i><span class="sr">${names[i]}</span>${fmt(p[st.day][0], 2)}</strong>`
+                  `<strong class="${cls[i]}"><i class="symbol ${cls[i]}"></i><span class="sr">${names[i]}</span>${fmt(p[st.day][0], 2)}</strong>`,
               )
               .join("");
           $$("[data-day]").forEach((b, i) => b.setAttribute("aria-pressed", i === st.day));
         }
 
-        const renderers = [relevance, topics, labels, trend];
+        const renderers = [relevance, topics, () => labels(false), () => labels(true), trend];
         function render(i, focus) {
           const section = $("#" + ids[i]);
           section.innerHTML = renderers[i]();
-          if (i === 3) dayReadout();
+          if (i === 4) dayReadout();
+          if (i === 1) highlight();
           if (focus) section.querySelector(focus)?.focus({ preventScroll: true });
         }
         function showAll() {
@@ -2317,6 +3251,7 @@
               st.mode === 2 ? "queries/search/0/1" : `relevance/both/${st.mode}/1`,
               `categories/${source(st.cat)}/${st.other}/${st.all + 1}`,
               `stance/${source(st.scope)}/${st.measure}/1`,
+              `harm/${source(st.hscope)}/${st.hmeasure}/1`,
               `replay/${st.day + 1}/${st.track}`,
             ][idx]
           );
@@ -2327,11 +3262,12 @@
         }
         function parse() {
           pause();
+          selected = null;
           st = study();
           opened.clear();
           const [domain, section, s, m, p] = location.hash.slice(1).split("/");
           st.d = +(domain === "politics");
-          const i = { queries: 0, relevance: 0, categories: 1, stance: 2, harm: 2, "by-day": 3, replay: 3 }[section];
+          const i = { queries: 0, relevance: 0, categories: 1, stance: 2, harm: 3, "by-day": 4, replay: 4 }[section];
           const metric = /^[0-2]$/.test(m) ? +m : 0;
           if (i === 0) st.mode = section === "queries" ? 2 : Math.min(1, metric);
           if (i === 1) {
@@ -2344,26 +3280,37 @@
             st.measure = metric;
           }
           if (i === 3) {
+            st.hscope = +(s === "feed");
+            st.hmeasure = metric;
+          }
+          if (i === 4) {
             st.track = metric;
             st.day = /^[1-7]$/.test(s) ? +s - 1 : 0;
           }
           showAll();
-          if (typeof i === "number") requestAnimationFrame(() => $("#" + ids[i]).scrollIntoView());
+          if (typeof i === "number")
+            requestAnimationFrame(() => {
+              const sec = $("#" + ids[i]);
+              sec.scrollIntoView();
+              sec.focus({ preventScroll: true });
+              progress();
+            });
           else window.scrollTo(0, 0);
         }
         function active() {
-          if (scrollY + innerHeight >= document.documentElement.scrollHeight - 15) return 3;
+          if (scrollY + innerHeight >= document.documentElement.scrollHeight - 15) return 4;
           const cutoff = $(".controlbar").offsetHeight + innerHeight * 0.4;
           return Math.max(
             0,
-            ids.findLastIndex((id) => $("#" + id).getBoundingClientRect().top <= cutoff)
+            ids.findLastIndex((id) => $("#" + id).getBoundingClientRect().top <= cutoff),
           );
         }
         function progress() {
           const y = $("#story").getBoundingClientRect().top,
             h = $(".controlbar").offsetHeight;
           $(".share-inline").hidden = y > h + 1;
-          $("#progress").style.transform = `scaleX(${Math.max(0, Math.min(1, (h - y) / Math.max(1, $("#story").offsetHeight - innerHeight + h)))})`;
+          $("#progress").style.transform =
+            `scaleX(${Math.max(0, Math.min(1, (h - y) / Math.max(1, $("#story").offsetHeight - innerHeight + h)))})`;
         }
         function pause() {
           clearInterval(timer);
@@ -2378,7 +3325,7 @@
         function advance(day) {
           st.day = day;
           dayReadout();
-          save(3);
+          save(4);
         }
         function play() {
           if (timer) {
@@ -2424,8 +3371,10 @@
             history.replaceState(null, "", location.pathname + location.search + (st.d ? "#politics" : ""));
           }
           if (action === "more") {
+            const before = b.getBoundingClientRect().top;
             st.all = +!st.all;
             render(i, "[data-action=more]");
+            if (!st.all) window.scrollBy(0, $("[data-action=more]").getBoundingClientRect().top - before);
             save(i);
           }
           if (domain !== undefined && +domain !== st.d) {
@@ -2433,6 +3382,7 @@
               node = $("#" + ids[a]),
               before = node.getBoundingClientRect().top;
             st.d = +domain;
+            selected = null;
             showAll();
             window.scrollBy(0, node.getBoundingClientRect().top - before);
             if (scrollY < 80) history.replaceState(null, "", location.pathname + location.search + (st.d ? "#politics" : ""));
@@ -2440,7 +3390,10 @@
           }
           if (key) {
             st[key] = +index;
-            if (key === "cat") st.all = 0;
+            if (key === "cat") {
+              selected = null;
+              st.all = 0;
+            }
             render(i, `[data-key="${key}"][data-index="${index}"]`);
             save(i);
           }
@@ -2451,7 +3404,7 @@
             else opened.add(i);
             b.setAttribute("aria-expanded", !sheet.hidden);
             b.lastChild.textContent = sheet.hidden ? (i === 0 && st.mode === 2 ? "View query table" : "View data and 95% CIs") : "Hide table";
-            if (!sheet.hidden && sheet.getBoundingClientRect().top > innerHeight * 0.76) sheet.scrollIntoView({ block: "center" });
+            if (!sheet.hidden && sheet.getBoundingClientRect().top > innerHeight * 0.76) sheet.scrollIntoView({ block: "start" });
           }
           if (day !== undefined) advance(+day);
           progress();
@@ -2461,7 +3414,10 @@
           if (!field) return;
           pause();
           const i = ids.indexOf(e.target.closest("section").id);
-          if (field === "other") st.all = 0;
+          if (field === "other") {
+            selected = null;
+            st.all = 0;
+          }
           st[field] = Number(e.target.value);
           render(i, `[data-field="${field}"]`);
           save(i);
@@ -2473,13 +3429,51 @@
         document.addEventListener("visibilitychange", () => {
           if (document.hidden) pause();
         });
-        $("#story").innerHTML = ids.map((id, i) => `<section class="chapter" id="${id}" aria-labelledby="title${i}"></section>`).join("");
+        $("#story").innerHTML = ids
+          .map((id, i) => `<section class="chapter" tabindex="-1" id="${id}" aria-labelledby="title${i}"></section>`)
+          .join("");
         $("#method").addEventListener("click", (e) => {
           if (e.target !== $("#method")) return;
           const r = e.target.getBoundingClientRect();
           if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) e.target.close();
         });
+
+        $("#headlines").addEventListener("click", (e) => {
+          const a = e.target.closest("a");
+          if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          if (a.hash !== location.hash) history.pushState(null, "", a.hash);
+          parse();
+        });
+        document.addEventListener("pointerover", (e) => {
+          const el = e.target.closest("[data-band]");
+          if (el && e.pointerType === "mouse") highlight(+el.dataset.band);
+        });
+        document.addEventListener("pointerout", (e) => {
+          if (e.target.closest("[data-band]") && e.pointerType === "mouse") highlight();
+        });
+        document.addEventListener("focusin", (e) => {
+          if (e.target.matches("button[data-band]")) highlight(+e.target.dataset.band);
+        });
+        document.addEventListener("focusout", (e) => {
+          if (e.target.matches("button[data-band]")) highlight();
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            selected = null;
+            highlight();
+            pause();
+          }
+        });
+        document.addEventListener("click", (e) => {
+          const f = e.target.closest("[data-band]");
+          if (!f) return;
+          selected = selected === +f.dataset.band ? null : +f.dataset.band;
+          highlight();
+        });
+
         cover();
+        headlines();
         parse();
         progress();
       })();
